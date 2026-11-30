@@ -10,3 +10,9 @@ function valid_password(string $password): bool
 {
     return strlen($password) >= 8 && strlen($password) <= 72 && !str_contains($password, "\0");
 }
+
+function valid_text(string $value, int $limit): bool
+{
+    return strlen($value) <= $limit * 4
+        && preg_match('/\A[^\x00]{0,' . $limit . '}\z/u', $value) === 1;
+}

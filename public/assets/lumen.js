@@ -9,3 +9,12 @@ document.querySelectorAll("[data-password]").forEach((button) => {
         button.setAttribute("aria-label", button.textContent + " " + label);
     });
 });
+
+const requestForm = document.querySelector("[data-request-form]");
+if (requestForm) {
+    requestForm.addEventListener("change", ({ target }) => {
+        if (target.matches("input[data-summary]")) {
+            requestForm.querySelector(`[data-summary-for="${target.name}"]`).textContent = target.dataset.summary;
+        }
+    });
+}

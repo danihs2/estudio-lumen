@@ -18,6 +18,7 @@
             <h2>Enlaces rápidos</h2>
             <a href="/servicios.php">Catálogo de servicios</a>
             <?php if ($role !== 'estudio'): ?><br><a href="/solicitud.php">Nueva solicitud</a><?php endif; ?>
+            <?php if ($role === 'cliente'): ?><br><a href="/mis-trabajos.php">Mis trabajos</a><?php endif; ?>
             <?php if ($role !== 'cliente'): ?><br><a href="/estudio/trabajos.php">Panel del estudio</a><?php endif; ?>
         </div>
     </div>

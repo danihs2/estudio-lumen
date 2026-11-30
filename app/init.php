@@ -7,7 +7,8 @@ require __DIR__ . '/validation.php';
 $pdo = db();
 $pdo->exec('BEGIN IMMEDIATE');
 try {
-    if ((int) $pdo->query('PRAGMA user_version')->fetchColumn() === 0) {
+    $version = (int) $pdo->query('PRAGMA user_version')->fetchColumn();
+    if ($version === 0) {
         $email = strtolower(trim((string) getenv('ESTUDIO_EMAIL')));
         $password = (string) getenv('ESTUDIO_PASSWORD');
         if (!valid_email($email) || !valid_password($password)) {
@@ -43,6 +44,26 @@ try {
             INSERT INTO products (name, description) VALUES
                 ('Paquete digital', 'Entrega digital de las fotografías seleccionadas.');
             PRAGMA user_version = 1;
+        ");
+    }
+    if ($version < 2) {
+        $pdo->exec("
+            CREATE TABLE jobs (
+                id INTEGER PRIMARY KEY,
+                client_id INTEGER NOT NULL REFERENCES users(id),
+                service_id INTEGER NOT NULL REFERENCES services(id),
+                product_id INTEGER NOT NULL REFERENCES products(id),
+                service_name TEXT NOT NULL,
+                product_name TEXT NOT NULL,
+                format TEXT NOT NULL CHECK(format IN ('Color', 'Blanco y negro')),
+                notes TEXT NOT NULL DEFAULT '',
+                status TEXT NOT NULL DEFAULT 'Solicitado'
+                    CHECK(status IN ('Solicitado', 'En selección', 'Selección confirmada', 'Listo')),
+                created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+                zip_path TEXT
+            );
+            CREATE INDEX jobs_by_client ON jobs(client_id, id);
+            PRAGMA user_version = 2;
         ");
     }
     $pdo->exec('COMMIT');

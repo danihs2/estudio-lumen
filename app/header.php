@@ -19,7 +19,10 @@
             <a href="/"<?= $title === 'Inicio' ? ' aria-current="page"' : '' ?>>Inicio</a>
             <a href="/servicios.php"<?= $title === 'Servicios' ? ' aria-current="page"' : '' ?>>Servicios</a>
             <?php if (($_SESSION['user']['role'] ?? null) !== 'estudio'): ?>
-                <a href="/solicitud.php">Nueva solicitud</a>
+                <a href="/solicitud.php"<?= $title === 'Nueva solicitud' ? ' aria-current="page"' : '' ?>>Nueva solicitud</a>
+            <?php endif; ?>
+            <?php if (($_SESSION['user']['role'] ?? null) === 'cliente'): ?>
+                <a href="/mis-trabajos.php"<?= $title === 'Mis trabajos' ? ' aria-current="page"' : '' ?>>Mis trabajos</a>
             <?php endif; ?>
         </nav>
         <div class="account">

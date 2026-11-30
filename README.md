@@ -1,6 +1,9 @@
 # Estudio Lumen
 
-Plataforma escolar de un estudio fotográfico. La fase 1 incluye inicio, catálogo público, registro, sesiones y acceso separado para clientes y estudio. Las rutas de solicitud y del panel muestran un aviso hasta que se implemente la fase 2.
+Plataforma escolar de un estudio fotográfico. Un cliente puede registrarse, solicitar una sesión y consultar sus trabajos. El estudio puede revisar las solicitudes y el directorio de clientes, y administrar los servicios y productos disponibles.
+
+- [Especificación](docs/SPEC_Estudio_Fotografico.md)
+- [Inventario de imágenes](docs/inventario-imagenes.md)
 
 ## Arranque local
 
@@ -28,12 +31,17 @@ Si ya tienes un proxy HTTPS en esa máquina, deja el perfil vacío, conserva `SE
 
 Apache publica `public/`. La inicialización y las plantillas PHP están en `app/`. Docker monta `storage/`, que conserva `db.sqlite` y los directorios `fotos/` y `entregas/`. Para trasladar la instalación, detén la aplicación y copia también ese directorio.
 
-## Demostración de la fase 1
+## Actualizar desde la fase 1
+
+Ejecuta `docker compose up -d --build` con el mismo `.env` y `storage/`. Al arrancar, la aplicación agrega la tabla de trabajos a la base SQLite existente y conserva cuentas y catálogos.
+
+## Demostración de la fase 2
 
 1. Abre **Servicios** como visitante y pulsa **Solicitar** en **Sesión individual**.
-2. Crea una cuenta de cliente e inicia sesión. Aparecerá el aviso de la fase 2 con el servicio que elegiste.
-3. Con la sesión del cliente abierta, intenta entrar a `/estudio/trabajos.php`. La aplicación responde con un acceso restringido. Cierra sesión.
-4. Inicia sesión con las credenciales de estudio. Verás la pantalla protegida del panel.
-5. Recrea el contenedor con `docker compose up -d --force-recreate app`. Verifica que ambas cuentas sigan funcionando y que el catálogo conserve el servicio.
+2. Crea una cuenta de cliente e inicia sesión. El servicio elegido ya estará seleccionado. Elige el producto y el formato, y confirma la solicitud.
+3. Comprueba que el trabajo aparece en **Mis trabajos** con estado **Solicitado**. Inicia sesión como otro cliente para comprobar que su lista es independiente.
+4. Entra con la cuenta del estudio y revisa el trabajo en **Trabajos** y al cliente en **Clientes**.
+5. Desactiva un servicio o producto desde su catálogo. Abre una solicitud nueva para comprobar que la opción desapareció. El trabajo previo conserva los datos confirmados.
+6. Recrea el contenedor con `docker compose up -d --force-recreate app` y comprueba que las cuentas, el catálogo y los trabajos siguen disponibles.
 
-La prueba HTTP `php tests/smoke.php http://127.0.0.1:8080` usa las variables `ESTUDIO_EMAIL` y `ESTUDIO_PASSWORD` del entorno de la terminal. Ejecútala contra una instalación de prueba, ya que registra una cuenta cliente.
+La prueba HTTP `php tests/smoke.php http://127.0.0.1:8080` usa las variables `ESTUDIO_EMAIL` y `ESTUDIO_PASSWORD` del entorno de la terminal. Ejecútala contra una instalación de prueba aislada con los datos iniciales activos, ya que registra cuentas y trabajos, y modifica los catálogos.

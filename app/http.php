@@ -45,7 +45,12 @@ function require_csrf(): void
 
 function service_id(array $input): int|false
 {
-    return filter_var(field($input, 'servicio'), FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
+    return positive_id($input, 'servicio');
+}
+
+function positive_id(array $input, string $key): int|false
+{
+    return filter_var(field($input, $key), FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
 }
 
 function request_path(array $input): string
@@ -78,7 +83,7 @@ function stop_page(int $status, string $message): never
     http_response_code($status);
     $title = match ($status) {
         403 => 'Acceso restringido',
-        404 => 'Servicio no disponible',
+        404 => 'Registro no disponible',
         405 => 'Método no permitido',
     };
     $action = '/';
