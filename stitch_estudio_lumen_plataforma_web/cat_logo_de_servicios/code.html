@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "background": "#fdf8f6",
+          "on-primary-fixed": "#380d00",
+          "on-tertiary-fixed": "#301400",
+          "inverse-surface": "#31302f",
+          "primary": "#9c3f19",
+          "on-error": "#ffffff",
+          "tertiary": "#80512e",
+          "primary-fixed-dim": "#ffb59b",
+          "on-surface-variant": "#56423b",
+          "inverse-primary": "#ffb59b",
+          "on-tertiary-container": "#fffbff",
+          "on-secondary": "#ffffff",
+          "error": "#ba1a1a",
+          "on-tertiary": "#ffffff",
+          "on-secondary-container": "#5e684e",
+          "surface-container": "#f2edeb",
+          "surface-tint": "#9f411b",
+          "surface-container-lowest": "#ffffff",
+          "on-secondary-fixed-variant": "#414a32",
+          "surface-container-low": "#f7f3f0",
+          "on-primary-container": "#fffbff",
+          "outline-variant": "#ddc0b7",
+          "inverse-on-surface": "#f4f0ee",
+          "secondary-fixed-dim": "#c0cbac",
+          "surface": "#fdf8f6",
+          "primary-fixed": "#ffdbcf",
+          "secondary-fixed": "#dce7c7",
+          "tertiary-fixed-dim": "#f7b98e",
+          "tertiary-container": "#9c6944",
+          "on-error-container": "#93000a",
+          "secondary": "#586249",
+          "on-surface": "#1c1b1a",
+          "surface-dim": "#ddd9d7",
+          "outline": "#89726a",
+          "on-primary-fixed-variant": "#7f2b04",
+          "error-container": "#ffdad6",
+          "on-tertiary-fixed-variant": "#673d1b",
+          "on-secondary-fixed": "#161e0a",
+          "on-background": "#1c1b1a",
+          "secondary-container": "#dce7c7",
+          "primary-container": "#bc572f",
+          "surface-bright": "#fdf8f6",
+          "surface-variant": "#e6e2df",
+          "surface-container-high": "#ece7e5",
+          "tertiary-fixed": "#ffdcc5",
+          "on-primary": "#ffffff",
+          "surface-container-highest": "#e6e2df"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-xs": "0.25rem",
+          "space-sm": "0.5rem",
+          "margin": "2rem",
+          "gutter-desktop": "2.5rem",
+          "space-lg": "1.75rem",
+          "space-xl": "3rem",
+          "gutter-mobile": "1rem",
+          "margin-desktop": "4rem",
+          "space-md": "1rem",
+          "gutter": "1.5rem",
+          "margin-mobile": "1.25rem"
+        },
+        "fontFamily": {
+          "label-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "body-md": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-lg": [
+            "Playfair Display"
+          ],
+          "label-md": [
+            "Plus Jakarta Sans"
+          ],
+          "display-lg-mobile": [
+            "Playfair Display"
+          ],
+          "headline-sm": [
+            "Playfair Display"
+          ],
+          "headline-lg-mobile": [
+            "Playfair Display"
+          ],
+          "label-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "display-lg": [
+            "Playfair Display"
+          ],
+          "headline-md": [
+            "Playfair Display"
+          ],
+          "body-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "body-lg": [
+            "Plus Jakarta Sans"
+          ]
+        },
+        "fontSize": {
+          "label-sm": [
+            "10px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.08em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "15px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "400"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.04em",
+              "fontWeight": "500"
+            }
+          ],
+          "display-lg-mobile": [
+            "38px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "letterSpacing": "0em",
+              "fontWeight": "400"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "display-lg": [
+            "56px",
+            {
+              "lineHeight": "64px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-md": [
+            "26px",
+            {
+              "lineHeight": "34px",
+              "fontWeight": "500"
+            }
+          ],
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "400"
+            }
+          ]
+        }
+      },
+    },
+  }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(44,42,41,0.03)]"><div class="h-20 w-full px-margin-mobile md:px-margin-desktop flex items-center justify-between"><a class="flex items-center gap-space-md group" data-path="inicio" href="#"><img alt="Estudio Lumen Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1aXmC9aaMuuzqjTidTzRhvESgKvKV5NF4tPE699L4zpn33YXj3AYMbKPqCGASA9qocTyRXsNc0YYrDk79n6tuymgg6IzvAPVafUtHLRS-EabcIl2u6mTRkx0GVPLR4U5EzRndQ_NM28ACTd9Pp5VS1_FrQ-WKFUrXEqSHts_doOaQEO6qWaOsbhUKBs8VhA2Ap32KsgIxJ17ED7kFWEG3TyN-tOZyv0f7Yyg9Apwh"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none group-hover:text-primary transition-colors">Estudio Lumen</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-outline mt-0.5">Fotografía de Autor</span></div></a><nav class="hidden lg:flex items-center gap-gutter-desktop" data-active-classes="text-primary font-semibold"><a class="font-label-lg text-label-lg tracking-wide text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="inicio" href="#">Inicio</a><a aria-current="page" class="tracking-wide transition-colors py-1 text-primary font-semibold" data-path="servicios" href="#">Servicios</a><a class="font-label-lg text-label-lg tracking-wide text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="nueva-solicitud" href="#">Nueva Solicitud</a><a class="font-label-lg text-label-lg tracking-wide text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="mis-trabajos" href="#">Mis Trabajos</a><a class="font-label-lg text-label-lg tracking-wide text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="galeria" href="#">Galería</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center font-label-md text-label-md tracking-wider text-outline hover:text-primary transition-colors uppercase" data-path="panel-del-estudio" href="#">Panel del Estudio</a><a class="flex items-center gap-space-sm pl-space-md text-on-surface-variant hover:text-primary transition-colors group" data-path="mi-cuenta" href="#"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="hidden md:inline-block font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">Mi Cuenta</span></a></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Curatorial Header Section -->
+<section class="w-full px-margin-mobile md:px-margin-desktop pt-space-lg pb-space-md">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-space-lg">
+<div class="max-w-2xl">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Colección de Comisiones 2024</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight leading-none mb-space-sm">
+          Nuestros Servicios
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+          Experiencias fotográficas diseñadas con intención estética, dirección artística y entrega de archivo curado. Cada pieza responde a la búsqueda de luz pura y atemporalidad plástica.
+        </p>
+</div>
+<!-- Atelier Quick Facts Pill -->
+<div class="flex items-center gap-space-md bg-surface-container-low px-space-md py-space-sm rounded-xl self-start md:self-auto">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Disponibilidad Atelier</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-normal">Primavera — Verano</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-lg">calendar_today</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Filter Tabs -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-space-md sticky top-20 z-40 bg-surface/95 backdrop-blur-md">
+<div class="max-w-7xl mx-auto flex items-center justify-between gap-space-md overflow-x-auto pb-1 no-scrollbar" id="filter-container">
+<div aria-label="Categorías de Servicios" class="flex items-center gap-space-xs md:gap-space-sm flex-nowrap" role="tablist">
+<button class="filter-tab active-filter px-space-md py-2.5 rounded-full font-label-md text-label-md transition-all duration-200 bg-primary text-on-primary shadow-sm whitespace-nowrap cursor-pointer" data-filter="all" type="button">
+          Todos (6)
+        </button>
+<button class="filter-tab px-space-md py-2.5 rounded-full font-label-md text-label-md transition-all duration-200 bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface whitespace-nowrap cursor-pointer" data-filter="retrato" type="button">
+          Retrato &amp; Editorial
+        </button>
+<button class="filter-tab px-space-md py-2.5 rounded-full font-label-md text-label-md transition-all duration-200 bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface whitespace-nowrap cursor-pointer" data-filter="bodas" type="button">
+          Bodas &amp; Parejas
+        </button>
+<button class="filter-tab px-space-md py-2.5 rounded-full font-label-md text-label-md transition-all duration-200 bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface whitespace-nowrap cursor-pointer" data-filter="arquitectura" type="button">
+          Comercial &amp; Arquitectura
+        </button>
+<button class="filter-tab px-space-md py-2.5 rounded-full font-label-md text-label-md transition-all duration-200 bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-on-surface whitespace-nowrap cursor-pointer" data-filter="fotolibros" type="button">
+          Fotolibros &amp; Archivo
+        </button>
+</div>
+<div class="hidden xl:flex items-center gap-space-xs text-outline font-label-sm text-label-sm uppercase tracking-widest pl-space-md">
+<span>Formato Analógico &amp; Digital</span>
+</div>
+</div>
+</section>
+<!-- Editorial Services Grid (3 Columns) -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-space-lg">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-desktop" id="services-grid">
+<!-- Card 1: Retrato Editorial & Personal Branding -->
+<article class="service-card group flex flex-col bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:shadow-xl hover:shadow-inverse-surface/5" data-category="retrato">
+<div class="relative aspect-[4/5] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="High-end fine art portrait of an artist in a warm minimalist studio setting. Soft natural window light casting delicate shadows across cotton canvas backdrops. Cinematic muted earth tones with deep mahogany, terracotta, and warm ivory accents, shot on medium format 120mm film." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAto1auP2gyxNPGgjES2c9lmCNi6Rk8C3xxxC5j8aTtdGwgUvGTGEhJIhTkTfsN74eS1OHidmwMKowWOd749_NvtCUb77MFSkxHCjQpVfbM3tQzKNp6fN4IFjdVlGr0zDSZqmXJoZf4ZM0nKtzCYzUZCWJzKN9E-esbst5qssq0J8RLXjl_mYQ6valGDijS-FfJR8eSUt-0nOR_h4vXz4o2Y24RRJDDP-lH6f6U8gzG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent opacity-60"></div>
+<div class="absolute top-4 left-4">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-sm rounded-full font-label-sm text-label-sm text-primary tracking-wider uppercase font-semibold">
+              01 / Atelier
+            </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-on-primary">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>3 Horas de Sesión</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">photo_camera</span>
+<span>25 Obras Master</span>
+</div>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between bg-surface-container-low">
+<div>
+<div class="flex items-baseline justify-between mb-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors leading-tight">
+                Retrato Editorial &amp; Personal Branding
+              </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md line-clamp-3">
+              Fotografía de estudio con iluminación de autor y dirección de pose personalizada. Incluye 2 cambios de estilismo asistido y postproducción curatorial de grano fino.
+            </p>
+<div class="space-y-space-xs mb-space-lg">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">palette</span>
+<span>Asesoría cromática y moodboard previo</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">auto_stories</span>
+<span>Entrega en caja entelada de lino y archivo digital</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md bg-surface-container-high/40 -mx-space-lg -mb-space-lg px-space-lg pb-space-lg mt-auto flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Inversión Desde</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">$14,500 <span class="text-xs font-normal text-on-surface-variant">MXN</span></span>
+</div>
+<a class="px-space-md py-2.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 text-center inline-flex items-center gap-1.5 shadow-sm" data-path="nueva-solicitud" href="#">
+<span>Solicitar</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 2: Cobertura de Bodas & Documental -->
+<article class="service-card group flex flex-col bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:shadow-xl hover:shadow-inverse-surface/5" data-category="bodas">
+<div class="relative aspect-[4/5] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Intimate cinematic wedding moment in colonial courtyard in Oaxaca. Bride and groom enveloped in natural golden evening light, motion blur on silk dress fabric, authentic and non-staged documentary capture with warm terracotta walls in background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4hs_r52zknmxFFYEHXuLzBK5eBPwlp4lYrA97YN2hiQgtqMzKBTPe2UsKygDfzCrZhwPTiR7iDY5hNPT4D78MviKaYVvd5P7yA6zjNqzGWxddHAgURRhTXjO-9RJzrpDo-TuXyMoPSAvlSSsqPMyT2Xq63Sx-F5Y6jf1zBS4eO-gfJh7VUtVIVhUiqP8aJKFA6PAFpvqgz_qOHmqoKdCtCeE2Yam1DX_gH_hB0CVa"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent opacity-60"></div>
+<div class="absolute top-4 left-4">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-sm rounded-full font-label-sm text-label-sm text-secondary font-semibold tracking-wider uppercase">
+              02 / Documental
+            </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-on-primary">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">hourglass_top</span>
+<span>10 Horas Continuas</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">collections</span>
+<span>450+ Curadas</span>
+</div>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between bg-surface-container-low">
+<div>
+<div class="flex items-baseline justify-between mb-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors leading-tight">
+                Cobertura de Bodas &amp; Documental
+              </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md line-clamp-3">
+              Narrativa cinematográfica completa con enfoque observacional y poético. Cobertura inmersiva de 10 horas con doble fotógrafo y entrega de galería privada online con descarga en alta resolución.
+            </p>
+<div class="space-y-space-xs mb-space-lg">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">group</span>
+<span>Dirección de dos autores visuales</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">photo_library</span>
+<span>Preselección de 50 tomas en 72 horas</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md bg-surface-container-high/40 -mx-space-lg -mb-space-lg px-space-lg pb-space-lg mt-auto flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Inversión Desde</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">$48,000 <span class="text-xs font-normal text-on-surface-variant">MXN</span></span>
+</div>
+<a class="px-space-md py-2.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 text-center inline-flex items-center gap-1.5 shadow-sm" data-path="nueva-solicitud" href="#">
+<span>Solicitar</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 3: Arquitectura, Interiores & Espacios -->
+<article class="service-card group flex flex-col bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:shadow-xl hover:shadow-inverse-surface/5" data-category="arquitectura">
+<div class="relative aspect-[4/5] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Architectural photograph of a modern brutalist concrete house in Mexico City with large floor-to-ceiling glass, filtered afternoon sunlight, raw wood textures and lush endemic garden courtyard. Pure geometric perspective, publication ready." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi6MunuJW1V-JcBAOfgo6JsQ0pUWyhXIzcF7pUvGnsvEf0j2jIYqU5ePqR9Fa3-41BRV4tzCXOsVNU-GL79-xfBoHVUXix_HzWfFmWQ-8XeQcRlirkahXLx3XFRdiABDnl7CJnJUYK6BHD_3Zn4xjcetdnLjL5V1haeul-TaON1hs3H4qZmxMsZuoLFYkIs2u9hRNWPuxbjDc2z-q0Z4iP3jYTYBY-qBvrV64uhEtf"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent opacity-60"></div>
+<div class="absolute top-4 left-4">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-sm rounded-full font-label-sm text-label-sm text-tertiary font-semibold tracking-wider uppercase">
+              03 / Espacios
+            </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-on-primary">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">wb_sunny</span>
+<span>Luz Natural / Crepúsculo</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">view_quilt</span>
+<span>18 Perspectivas</span>
+</div>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between bg-surface-container-low">
+<div>
+<div class="flex items-baseline justify-between mb-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors leading-tight">
+                Arquitectura, Interiores &amp; Espacios
+              </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md line-clamp-3">
+              Composición visual de líneas puras, equilibrio entre luz natural y artificial para despachos de arquitectura, hotelería boutique y diseño de interiores contemporáneo.
+            </p>
+<div class="space-y-space-xs mb-space-lg">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">straighten</span>
+<span>Corrección de perspectiva tilt-shift</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span>Licencia de uso editorial y comercial incluida</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md bg-surface-container-high/40 -mx-space-lg -mb-space-lg px-space-lg pb-space-lg mt-auto flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Inversión Desde</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">$22,000 <span class="text-xs font-normal text-on-surface-variant">MXN</span></span>
+</div>
+<a class="px-space-md py-2.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 text-center inline-flex items-center gap-1.5 shadow-sm" data-path="nueva-solicitud" href="#">
+<span>Solicitar</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 4: Campañas de Moda & Lookbook -->
+<article class="service-card group flex flex-col bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:shadow-xl hover:shadow-inverse-surface/5" data-category="retrato">
+<div class="relative aspect-[4/5] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="High fashion editorial shoot in an artisanal weaving studio. Model wearing sculpted neutral-toned organic garments, striking dynamic pose amidst looms, directional warm sunbeam breaking through wooden shutters, rich filmic grain." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSOIhbOZ2dHhAw0dEiuJe8obuceYDT07A4lo3FAeqNvN8COxgkojdoCgFvAE0HKvdhB_PLbNTcH9zDtSpp9pXYRlYksGdBFhcvzqYdgF_tKQHBlYKLpSiGy7Up9DEVlnzljvqDuUDn4byX1fLTez-C-nwVb3vsbWdfAy4iAD-XKyInXuGKbVBl2tels8f-twiQ45kHs0p-o_7o-yi0FN-pLWpKQYlCxDrCBarKLsIy"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent opacity-60"></div>
+<div class="absolute top-4 left-4">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-sm rounded-full font-label-sm text-label-sm text-primary font-semibold tracking-wider uppercase">
+              04 / Editorial
+            </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-on-primary">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">apartment</span>
+<span>Locación o Ciclorama</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">layers</span>
+<span>Lookbook Completo</span>
+</div>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between bg-surface-container-low">
+<div>
+<div class="flex items-baseline justify-between mb-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors leading-tight">
+                Campañas de Moda &amp; Lookbook
+              </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md line-clamp-3">
+              Producción integral en locación o ciclorama privado, estilismo asistido y postproducción de alta gama. Pensado para marcas de indumentaria y diseñadores independientes.
+            </p>
+<div class="space-y-space-xs mb-space-lg">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">brush</span>
+<span>Asistencia de arte y peinado en set</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">aspect_ratio</span>
+<span>Formatos listos para print e-commerce y reels</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md bg-surface-container-high/40 -mx-space-lg -mb-space-lg px-space-lg pb-space-lg mt-auto flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Inversión Desde</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">$34,000 <span class="text-xs font-normal text-on-surface-variant">MXN</span></span>
+</div>
+<a class="px-space-md py-2.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 text-center inline-flex items-center gap-1.5 shadow-sm" data-path="nueva-solicitud" href="#">
+<span>Solicitar</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 5: Sesiones Familiares Intimistas -->
+<article class="service-card group flex flex-col bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:shadow-xl hover:shadow-inverse-surface/5" data-category="bodas">
+<div class="relative aspect-[4/5] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Candid, warm intimate black and white portrait of a mother holding her toddler near a sunlit breakfast table with linen curtains, genuine laughs, cinematic softness, printed on textured baryta paper aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAR6oe1yIk2DBSQnTuVqVPZv5r9xEKHKd-UBiDgUTMXe2oOOuJU11Yw3MlGWy5tDKBvaz5sEnQEIEVHxE8FiUfe8VLZuDAwjKK3ysJ1-ToJp7WHs02wxnscshc2yBtUEXPQSldsR2-29Q2oNBmt4EE0KOWC5NIEk6ctXrZnIYoPMD-LPQn1z11oW4XATQ3SyaMf5gIMe-U4gFfWOz526Gk_-8uMFIAucvguH_5oeNPI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent opacity-60"></div>
+<div class="absolute top-4 left-4">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-sm rounded-full font-label-sm text-label-sm text-secondary font-semibold tracking-wider uppercase">
+              05 / Intimista
+            </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-on-primary">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">home</span>
+<span>En Hogar / Amanecer</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">filter_vintage</span>
+<span>40 Retratos Finales</span>
+</div>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between bg-surface-container-low">
+<div>
+<div class="flex items-baseline justify-between mb-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors leading-tight">
+                Sesiones Familiares Intimistas
+              </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md line-clamp-3">
+              Fotografía natural y espontánea en casa o exteriores al amanecer. Una atmósfera relajada y respetuosa que captura la conexión y el paso del tiempo sin artificios.
+            </p>
+<div class="space-y-space-xs mb-space-lg">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">favorite</span>
+<span>Ritmo pausado para niños y mascotas</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">burst_mode</span>
+<span>5 impresiones fine art algodón 20x25cm</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md bg-surface-container-high/40 -mx-space-lg -mb-space-lg px-space-lg pb-space-lg mt-auto flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Inversión Desde</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">$12,000 <span class="text-xs font-normal text-on-surface-variant">MXN</span></span>
+</div>
+<a class="px-space-md py-2.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 text-center inline-flex items-center gap-1.5 shadow-sm" data-path="nueva-solicitud" href="#">
+<span>Solicitar</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 6: Archivo de Producto & Objetos -->
+<article class="service-card group flex flex-col bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:shadow-xl hover:shadow-inverse-surface/5" data-category="fotolibros">
+<div class="relative aspect-[4/5] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Still life photograph of handcrafted ceramic vessels and raw volcanic stone on textured linen fabric. Subtle grazing side light highlighting micro-textures, warm earthy palette of terracotta, ochre, bone white and muted umber." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWRmGTCgih4UixZU5NaS3hnyokbLyfvPqybGaizV5g78z-qhCTDGM6CO6BJGCPB8vO4EUxauj85_qmgPCuWRzXQRjAmTgwf97qkmLw1IUXD6Qk9FjzHzSOOg5CLpMFmgLttTg-Fbi5nxee3DDoavkrzayMyiyrgXIjkWBM9edg8AcnYrPhra-5CY5PR7-oHB48cr1PazUmaU60LO0KuMhPw8MwgS0A8MxIM7ohg2lT"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent opacity-60"></div>
+<div class="absolute top-4 left-4">
+<span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-sm rounded-full font-label-sm text-label-sm text-tertiary font-semibold tracking-wider uppercase">
+              06 / Bodegón
+            </span>
+</div>
+<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-on-primary">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">texture</span>
+<span>Enfoque Háptico &amp; Texturas</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">book</span>
+<span>Catálogo Editorial</span>
+</div>
+</div>
+</div>
+<div class="p-space-lg flex flex-col flex-1 justify-between bg-surface-container-low">
+<div>
+<div class="flex items-baseline justify-between mb-space-xs">
+<h2 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors leading-tight">
+                Archivo de Producto &amp; Objetos
+              </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md line-clamp-3">
+              Fotografía de bodegón contemporáneo para marcas de diseño, artesanía de lujo, joyería y piezas de arte coleccionable. Iluminación que exalta la materialidad.
+            </p>
+<div class="space-y-space-xs mb-space-lg">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">photo_filter</span>
+<span>Calibración cromática estricta para imprenta</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">menu_book</span>
+<span>Maqueta sugerida para fotolibro monográfico</span>
+</div>
+</div>
+</div>
+<div class="pt-space-md bg-surface-container-high/40 -mx-space-lg -mb-space-lg px-space-lg pb-space-lg mt-auto flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Inversión Desde</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">$18,500 <span class="text-xs font-normal text-on-surface-variant">MXN</span></span>
+</div>
+<a class="px-space-md py-2.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 text-center inline-flex items-center gap-1.5 shadow-sm" data-path="nueva-solicitud" href="#">
+<span>Solicitar</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Process & Curation Banner -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-space-xl bg-surface-container-low mt-space-lg">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-lg mb-space-xl">
+<div class="max-w-xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-space-xs inline-block">Metodología de Trabajo</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Cómo construimos cada pieza</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Un proceso íntimo que combina la disciplina del cuarto oscuro analógico con la precisión cromática digital más avanzada.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-desktop">
+<!-- Step 1 -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-headline-sm text-headline-sm mb-space-md">
+              1
+            </div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Diálogo &amp; Curaduría</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Reunión privada en el atelier para definir la intención conceptual, paleta lumínica y selección de formatos de captura.
+            </p>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline mt-space-md">Fase Preliminar</span>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed font-headline-sm text-headline-sm mb-space-md">
+              2
+            </div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Sesión de Captura</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Producción en tiempo pausado, respetando los ciclos de luz natural y la espontaneidad del sujeto con dirección empática.
+            </p>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline mt-space-md">Fase En Set</span>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed font-headline-sm text-headline-sm mb-space-md">
+              3
+            </div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Archivo &amp; Tiraje</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Laboratorio digital y artesanal. Entrega de galería interactiva para selección y producción de copias en papel algodón 100%.
+            </p>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline mt-space-md">Fase Preservación</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Editorial Bespoke Consultation Banner -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-space-xl">
+<div class="max-w-7xl mx-auto bg-inverse-surface text-inverse-on-surface rounded-2xl overflow-hidden shadow-2xl relative">
+<div class="absolute -right-24 -bottom-24 w-96 h-96 rounded-full bg-primary/20 blur-3xl pointer-events-none"></div>
+<div class="p-space-lg md:p-space-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-xl relative z-10">
+<div class="max-w-2xl">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-highest/10 text-primary-fixed mb-space-md">
+<span class="material-symbols-outlined text-[16px]">auto_awesome</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Comisiones a Medida</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-inverse-on-surface mb-space-sm leading-tight">
+            ¿Buscas una propuesta editorial o documental personalizada?
+          </h2>
+<p class="font-body-lg text-body-lg text-inverse-on-surface/80 leading-relaxed">
+            Diseñamos comisiones especiales para proyectos editoriales de gran formato, libros monográficos, residencias artísticas y destinos internacionales. Conversa directamente con el director del atelier.
+          </p>
+</div>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md w-full lg:w-auto">
+<a class="px-space-lg py-3.5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg transition-all duration-200 hover:bg-primary-container text-center inline-flex items-center justify-center gap-2 shadow-lg hover:-translate-y-0.5" data-path="nueva-solicitud" href="#">
+<span>Iniciar Consulta Privada</span>
+<span class="material-symbols-outlined text-[18px]">north_east</span>
+</a>
+<a class="px-space-lg py-3.5 rounded-lg bg-inverse-surface/80 text-inverse-on-surface border border-outline/30 hover:bg-inverse-surface font-label-lg text-label-lg transition-all duration-200 text-center" href="mailto:hola@estudiolumen.mx">
+            Escribir al Atelier
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Inline Script for Client-side Tab Filtering -->
+<script>
+    (function initServicesFilter() {
+      const tabs = document.querySelectorAll('.filter-tab');
+      const cards = document.querySelectorAll('.service-card');
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const filter = tab.getAttribute('data-filter');
+
+          tabs.forEach(t => {
+            t.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+            t.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+          });
+
+          tab.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+          tab.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+
+          cards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            if (filter === 'all' || category === filter) {
+              card.style.display = 'flex';
+              card.style.opacity = '0';
+              setTimeout(() => {
+                card.style.transition = 'opacity 300ms ease';
+                card.style.opacity = '1';
+              }, 10);
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl"><div class="w-full px-margin-mobile md:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-desktop"><div class="md:col-span-1"><div class="flex items-center gap-space-sm mb-space-md"><img alt="Estudio Lumen Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1aXmC9aaMuuzqjTidTzRhvESgKvKV5NF4tPE699L4zpn33YXj3AYMbKPqCGASA9qocTyRXsNc0YYrDk79n6tuymgg6IzvAPVafUtHLRS-EabcIl2u6mTRkx0GVPLR4U5EzRndQ_NM28ACTd9Pp5VS1_FrQ-WKFUrXEqSHts_doOaQEO6qWaOsbhUKBs8VhA2Ap32KsgIxJ17ED7kFWEG3TyN-tOZyv0f7Yyg9Apwh"/><span class="font-headline-sm text-headline-sm text-on-surface">Estudio Lumen</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs">Atelier de fotografía de autor, retrato editorial y comisiones de bellas artes. Cuidado curatorial y preservación fotográfica analógica y digital.</p></div><div><h4 class="font-label-md text-label-md uppercase tracking-widest text-outline mb-space-md">Ubicación &amp; Contacto</h4><p class="font-body-sm text-body-sm text-on-surface-variant mb-1">Colonia Roma Norte, Ciudad de México</p><p class="font-body-sm text-body-sm text-on-surface-variant mb-1"><a class="hover:text-primary transition-colors" href="mailto:hola@estudiolumen.mx">hola@estudiolumen.mx</a></p><p class="font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#">Instagram @estudiolumen</a></p></div><div><h4 class="font-label-md text-label-md uppercase tracking-widest text-outline mb-space-md">Horario de Atelier</h4><p class="font-body-sm text-body-sm text-on-surface-variant mb-1">Martes a Sábado: 10:00 — 19:00 hrs</p><p class="font-body-sm text-body-sm text-on-surface-variant mb-1">Sesiones y consultas privadas con cita previa</p><p class="font-body-sm text-body-sm text-on-surface-variant">Domingo y Lunes: Cerrado</p></div><div><h4 class="font-label-md text-label-md uppercase tracking-widest text-outline mb-space-md">Enlaces Rápidos</h4><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="servicios" href="#">Catálogo de Servicios</a></li><li><a class="hover:text-primary transition-colors" data-path="nueva-solicitud" href="#">Cotizar Comisión</a></li><li><a class="hover:text-primary transition-colors" data-path="galeria" href="#">Archivo Curado</a></li><li><a class="hover:text-primary transition-colors" data-path="panel-del-estudio" href="#">Portal Profesional</a></li></ul></div></div><div class="mt-space-xl pt-space-md flex flex-col md:flex-row items-center justify-between text-on-surface-variant"><span class="font-body-sm text-body-sm">© 2024 Estudio Lumen México. Todos los derechos reservados.</span><div class="flex items-center gap-space-lg mt-space-sm md:mt-0 font-label-sm text-label-sm uppercase tracking-wider text-outline"><span>Fotografía Fine Art</span><span>Ciudad de México</span></div></div></div></footer></body></html>

@@ -1,0 +1,6 @@
+.git
+.env
+.env.*
+storage
+tests
+stitch_estudio_lumen_plataforma_web

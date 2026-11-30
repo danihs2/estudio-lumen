@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"primary-fixed":"#ffdbcf","on-error-container":"#93000a","on-secondary":"#ffffff","secondary":"#586249","on-primary-fixed":"#380d00","primary":"#9c3f19","on-secondary-fixed-variant":"#414a32","surface-container-high":"#ece7e5","on-primary-container":"#fffbff","surface-container-lowest":"#ffffff","secondary-fixed-dim":"#c0cbac","background":"#fdf8f6","on-error":"#ffffff","tertiary-fixed-dim":"#f7b98e","tertiary-fixed":"#ffdcc5","on-tertiary":"#ffffff","inverse-surface":"#31302f","error":"#ba1a1a","secondary-container":"#dce7c7","on-tertiary-fixed":"#301400","outline-variant":"#ddc0b7","on-surface-variant":"#56423b","inverse-primary":"#ffb59b","error-container":"#ffdad6","surface-variant":"#e6e2df","on-primary":"#ffffff","on-tertiary-fixed-variant":"#673d1b","secondary-fixed":"#dce7c7","outline":"#89726a","surface":"#fdf8f6","primary-fixed-dim":"#ffb59b","on-surface":"#1c1b1a","tertiary":"#80512e","on-background":"#1c1b1a","surface-bright":"#fdf8f6","surface-dim":"#ddd9d7","on-secondary-fixed":"#161e0a","on-primary-fixed-variant":"#7f2b04","primary-container":"#bc572f","inverse-on-surface":"#f4f0ee","surface-container":"#f2edeb","surface-container-highest":"#e6e2df","surface-tint":"#9f411b","on-secondary-container":"#5e684e","tertiary-container":"#9c6944","on-tertiary-container":"#fffbff","surface-container-low":"#f7f3f0"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"2rem","space-xl":"3rem","gutter":"1.5rem","space-md":"1rem","margin-mobile":"1.25rem","space-xs":"0.25rem","gutter-desktop":"2.5rem","gutter-mobile":"1rem","margin-desktop":"4rem","space-sm":"0.5rem","space-lg":"1.75rem"},"fontFamily":{"label-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"display-lg-mobile":["Playfair Display"],"headline-md":["Playfair Display"],"headline-lg":["Playfair Display"],"body-lg":["Plus Jakarta Sans"],"headline-lg-mobile":["Playfair Display"],"headline-sm":["Playfair Display"],"display-lg":["Playfair Display"],"body-md":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"]},"fontSize":{"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.02em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"display-lg-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-md":["26px",{"lineHeight":"34px","fontWeight":"500"}],"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between py-6 px-5"><div class="flex flex-col gap-6"><div class="px-2 flex flex-col gap-1.5"><div class="flex items-center gap-2"><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface">Estudio Lumen</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">· Atelier</span></div><div class="inline-flex items-center gap-1.5 pt-1"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-medium">Panel del Estudio / Backoffice</span></div></div><nav class="flex flex-col gap-1" data-active-classes="bg-surface-container text-primary font-semibold shadow-[0_1px_4px_rgba(44,42,41,0.04)]"><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="trabajos" href="#"><span class="material-symbols-outlined text-[20px]">folder_special</span><span>Trabajos</span></a><a aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg transition-colors bg-surface-container text-primary font-semibold shadow-[0_1px_4px_rgba(44,42,41,0.04)]" data-path="detalle-del-trabajo" href="#"><span class="material-symbols-outlined text-[20px]">auto_stories</span><span>Detalle del Trabajo</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="servicios" href="#"><span class="material-symbols-outlined text-[20px]">photo_camera</span><span>Servicios</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="productos" href="#"><span class="material-symbols-outlined text-[20px]">filter_frames</span><span>Productos</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="clientes" href="#"><span class="material-symbols-outlined text-[20px]">contacts</span><span>Clientes</span></a></nav></div><div class="flex flex-col gap-4 pt-4"><div class="bg-surface-container rounded-xl p-3.5 flex flex-col gap-3"><div class="flex items-center gap-3"><div class="relative"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-primary-container text-[18px]">person</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface-container"></span></div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-on-surface truncate font-semibold">Mariana Valdés</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Directora de Curaduría</span></div></div><a class="w-full flex items-center justify-center gap-2 py-2 px-3 rounded-lg bg-surface-container-lowest text-on-surface font-label-sm text-label-sm tracking-wide hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="sitio-publico" href="#"><span class="material-symbols-outlined text-[16px]">open_in_new</span><span>Vista Cliente</span></a></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/85 backdrop-blur-xl z-40 flex items-center justify-between px-8 shadow-[0_1px_8px_rgba(44,42,41,0.03)]"><div class="flex items-center gap-4 flex-1 max-w-lg"><div class="w-full flex items-center gap-2.5 px-3.5 py-2 rounded-lg bg-surface-container-low text-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">search</span><input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant outline-none border-none" placeholder="Buscar por clave de archivo, obra o coleccionista..." type="text"/></div></div><div class="flex items-center gap-5"><div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low font-label-md text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-[16px]">calendar_today</span><span class="text-on-surface font-medium">Ciclo 2025</span><span class="material-symbols-outlined text-[16px]">expand_more</span></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[20px]">science</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Sub-header bar / Breadcrumb navigation -->
+<div class="px-8 py-6 bg-surface-container-low flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Volver a Trabajos</span>
+</a>
+<span class="text-outline-variant font-label-md">/</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Folio de Producción</span>
+</div>
+<div class="flex flex-wrap items-baseline gap-3">
+<h1 class="font-headline-md text-headline-md text-on-surface tracking-tight">Retrato Primavera 2025</h1>
+<span class="font-body-md text-body-md text-on-surface-variant font-medium">· Mariana Sotomayor</span>
+<span class="font-label-md text-label-md text-primary bg-primary-fixed/40 px-2.5 py-0.5 rounded-full">#LUM-2025-084</span>
+</div>
+</div>
+<!-- Actions & Status Badges -->
+<div class="flex flex-wrap items-center gap-3">
+<!-- Workflow Status Badge: En selección -->
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">En selección</span>
+<span class="text-outline font-label-sm">·</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">18 / 35 marcadas</span>
+</div>
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">cloud_sync</span>
+<span>Actualizar Galería</span>
+</button>
+<button class="inline-flex items-center gap-2 px-5 py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md shadow-sm hover:opacity-95 hover:-translate-y-0.5 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">package_2</span>
+<span>Generar Entrega (ZIP / Master TIFF)</span>
+</button>
+</div>
+</div>
+<!-- Main Content Layout: Asymmetric 2-Column Monograph Style -->
+<div class="px-8 py-8 flex flex-col xl:flex-row gap-8 items-start">
+<!-- Left Column: Master Project Data & Laboratory Timeline (40% xl) -->
+<div class="w-full xl:w-5/12 flex flex-col gap-6">
+<!-- Dossier Card: Client & Request Details -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col gap-6">
+<div class="flex items-center justify-between pb-3 border-b-0">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary text-[22px]">contact_page</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Ficha de Producción</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Atelier Roma Norte</span>
+</div>
+<!-- Client Info Block -->
+<div class="bg-surface-container-low rounded-lg p-4 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Cliente Titular</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Verificada</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-headline-sm text-headline-sm text-on-primary-fixed font-bold">
+              MS
+            </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Mariana Sotomayor</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">mariana.sotomayor@estudio.com</span>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-1 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-outline">phone</span>
+<span>+52 55 4192 8830</span>
+</div>
+</div>
+<!-- Technical Specification Matrix -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-surface-container-low rounded-lg p-3.5 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Servicio Solicitado</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Retrato Editorial &amp; Personal Branding</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sesión de estudio y locación</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3.5 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Producto Editorial</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Fotolibro en Lino Artesanal</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Papel algodón Hahnemühle Photo Rag</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3.5 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Formato de Entrega</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Giclée + Archivos Digitales Master</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">TIFF 16-bit AdobeRGB + Web JPG</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3.5 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Fecha de Captura</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">12 de Marzo, 2025</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cámara Hasselblad H6D-100c</span>
+</div>
+</div>
+<!-- Client Brief & Artistic Direction Notes -->
+<div class="bg-surface-container-low rounded-lg p-4 flex flex-col gap-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-tertiary">palette</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Indicaciones Curador &amp; Retoque</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-relaxed italic">
+            “Luz rasante suave matutina de 45°, contrastes orgánicos en textiles crudos de lino y lana virgen. Evitar sobreenfoque digital en tez; preservar grano cinematográfico de sensor y grano de emulsión fino.”
+          </p>
+</div>
+<!-- Progress Gauge Visualization -->
+<div class="bg-surface-container rounded-lg p-4 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface">Curaduría de Revelado</span>
+<span class="font-label-md text-label-md text-primary font-bold">51% Completado</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full transition-all duration-500" style="width: 51%"></div>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>18 aprobadas para masterizado</span>
+<span>Meta final: 25 piezas</span>
+</div>
+</div>
+</div>
+<!-- Laboratory Audit Log / Bitácora de Producción -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">science</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Bitácora de Laboratorio</span>
+</div>
+<button class="font-label-sm text-label-sm text-primary hover:underline font-semibold" type="button">+ Nota</button>
+</div>
+<div class="relative pl-6 flex flex-col gap-5 before:absolute before:left-2 before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-container-high">
+<!-- Item 1 -->
+<div class="relative flex flex-col gap-1">
+<span class="absolute -left-[1.4rem] top-1 w-2.5 h-2.5 rounded-full bg-primary ring-4 ring-surface-container-lowest"></span>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Selección de cliente registrada</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">16 Mar, 18:42</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Mariana Sotomayor marcó 18 pruebas preliminares a través del portal de coleccionista. Notificación remitida al impresor.
+            </p>
+</div>
+<!-- Item 2 -->
+<div class="relative flex flex-col gap-1">
+<span class="absolute -left-[1.4rem] top-1 w-2.5 h-2.5 rounded-full bg-secondary ring-4 ring-surface-container-lowest"></span>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Calibración cromática y perfiles ICC</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">15 Mar, 11:20</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Ajuste de densidad en sombras al 80%. Asignación de espacio de color Hahnemühle Photo Rag 308 gsm.
+            </p>
+</div>
+<!-- Item 3 -->
+<div class="relative flex flex-col gap-1">
+<span class="absolute -left-[1.4rem] top-1 w-2.5 h-2.5 rounded-full bg-tertiary ring-4 ring-surface-container-lowest"></span>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Galería de pruebas publicada</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">14 Mar, 09:15</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Hoja de contactos virtual generada con 35 archivos convertidos a visualización con marca de agua sRGB.
+            </p>
+</div>
+<!-- Item 4 -->
+<div class="relative flex flex-col gap-1">
+<span class="absolute -left-[1.4rem] top-1 w-2.5 h-2.5 rounded-full bg-outline-variant ring-4 ring-surface-container-lowest"></span>
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Ingesta RAW en Atelier</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">12 Mar, 16:30</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Descarga directa de tarjetas CFast de Hasselblad H6D. Copia espejo completada en NAS de archivo seguro.
+            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Digital Darkroom & Proofing Grid (7/12 xl) -->
+<div class="w-full xl:w-7/12 flex flex-col gap-6">
+<!-- Ingestion & Upload Zone (Zona de Atelier) -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">upload_file</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Zona de Carga y Revelado Digital</span>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-3 py-1 rounded-full font-semibold">
+            35 pruebas en hoja de contactos
+          </span>
+</div>
+<!-- Drag & Drop Canvas -->
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col items-center justify-center text-center cursor-pointer hover:bg-surface-container transition-all group">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest flex items-center justify-center text-primary group-hover:scale-110 transition-transform mb-3 shadow-sm">
+<span class="material-symbols-outlined text-[28px]">add_photo_alternate</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface mb-1">
+            Arrastra archivos RAW o TIFF 16-bit aquí
+          </span>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md mb-4">
+            Optimización automática para curaduría digital web con retención de metadatos EXIF y precalibración tonal.
+          </p>
+<div class="flex items-center gap-3">
+<button class="px-4 py-2 rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md hover:bg-surface-variant transition-colors" type="button">
+              Explorar disco local
+            </button>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Hasta 200 MB por placa</span>
+</div>
+</div>
+<!-- Upload & Optimization Active Status Bar -->
+<div class="bg-surface-container-low rounded-lg p-3.5 flex flex-col gap-2">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-medium flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">autorenew</span>
+              Optimizador web sRGB activo: 35/35 imágenes sincronizadas
+            </span>
+<span class="text-secondary font-bold">100% Completado</span>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-1.5 overflow-hidden">
+<div class="bg-secondary h-1.5 rounded-full" style="width: 100%"></div>
+</div>
+</div>
+</div>
+<!-- Active Curated Selection Section -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col gap-6">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">favorite</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Fotos Elegidas por Mariana</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              18 pruebas marcadas por la cliente para retoque final e impresión en Fotolibro.
+            </p>
+</div>
+<div class="flex items-center gap-2 self-start sm:self-auto">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">filter_list</span>
+<span>Filtrar</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-fixed text-on-primary-fixed font-label-md text-label-md hover:opacity-90 transition-opacity" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>Lote Alta Res</span>
+</button>
+</div>
+</div>
+<!-- Curated Grid of Selected Plates -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+<!-- Plate #01 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300">
+<div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Fine-art medium format portrait of a stylish Mexican woman looking thoughtfully off-camera, dramatic 45-degree morning sunlight filtering through studio blinds, wearing a tailored natural cream linen blazer, cinematic shadows, rich warm earthen tones, 8k museum quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwWLs1EShDLadnm8Bo678pRAm-5SHKNWAjHVx9TXX91_e05vz1SblS4gZClbK8kipk_xP9uT2rc--X3iJX0281LQMDtVpjcxSOU2p6gv4SglqyWPVbxdIScNdDo8XNVAMfrNStuZTWgtSnVkvnBJYVuxOjXN9GMPCT7ciPsTAh8_jLGNb1tXIpH_NG9_LeWdIBN-TZC1KvN2f3oOGsotHYB3mrPA-y3XXhOrnQGiLg"/>
+<!-- Status Pill Overlay -->
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Placa #01</span>
+</div>
+<div class="absolute top-3 right-3 w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<!-- Dark Scrim Bottom -->
+<div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-inverse-surface/80 to-transparent flex items-center justify-between text-surface-container-lowest">
+<span class="font-label-sm text-label-sm tracking-wide">RAW_084_001.IIQ</span>
+<span class="font-label-sm text-label-sm opacity-90">ISO 64 · 1/250s</span>
+</div>
+</div>
+<div class="p-3.5 flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Seleccionada por Mariana</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-medium">Retoque OK</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-1.5 px-2 rounded-lg bg-surface-container-highest text-on-surface font-label-sm text-label-sm hover:bg-surface-variant transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">zoom_in</span>
+<span>Inspeccionar</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-highest text-on-surface hover:text-primary transition-colors" title="Descargar TIFF" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Plate #02 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300">
+<div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Artistic close-up profile portrait of an elegant woman with delicate side-lighting catching her cheekbone, textured raw organic silk scarf draped loosely, soft warm architectural studio background, monochrome warmth, fine darkroom silver gelatin print quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUQ19ztHT31y75zebwfcHk1Bz-tFSRJ5Xrfv-nBqWSH30UJeJ6xBJe8sJXfFKzdxXblwBy3yPXWo5CXI_Nv166ru_mApDSsUKDO9nE4igyo2R5q9WiMJHMytFmjlyW-uLf-_ciquRL9I_LIo8Hvx8Eki05FlNL4guCsXiHulHEGWKgIXZYDymQe6oxRC9BG_hzTiSuSHa8Qze8b8VUkTKA3_oDS4JD9ibxe5N4rFKW"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Placa #02</span>
+</div>
+<div class="absolute top-3 right-3 w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-inverse-surface/80 to-transparent flex items-center justify-between text-surface-container-lowest">
+<span class="font-label-sm text-label-sm tracking-wide">RAW_084_004.IIQ</span>
+<span class="font-label-sm text-label-sm opacity-90">ISO 100 · 1/160s</span>
+</div>
+</div>
+<div class="p-3.5 flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Seleccionada por Mariana</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed-variant font-medium">En Revelado</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-1.5 px-2 rounded-lg bg-surface-container-highest text-on-surface font-label-sm text-label-sm hover:bg-surface-variant transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">zoom_in</span>
+<span>Inspeccionar</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-highest text-on-surface hover:text-primary transition-colors" title="Descargar TIFF" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Plate #04 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300">
+<div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Contemporary fine-art waist-up portrait of a woman seated gracefully on a vintage mid-century wooden chair in an airy sunlit courtyard atelier with terracotta walls, subtle olive branches casting soft botanical shadows, natural expression, warm ochre and terracotta tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUy5bRTHxWEz7UKkOSzvcUS1w9bGCYtGlynCBwMPlu1mP1pfouCkGWb3Rhm4r5kKxgigUJiNvIJSCSu9AW7drnZvsA55gpzmoJ6hqKDQ9jUh5V90rDGov9NLEn0KyRRY7Xa2Qt0AsNyA5xrH4V41ZrdDaCq4jgDYyCuwD6-EPueL9hbecIv4FBNnjU6chBIi_FANPg7pHFudFKzRENKI6Oc_OdCBmbcNSUloIPrJpN"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Placa #04</span>
+</div>
+<div class="absolute top-3 right-3 w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-inverse-surface/80 to-transparent flex items-center justify-between text-surface-container-lowest">
+<span class="font-label-sm text-label-sm tracking-wide">RAW_084_009.IIQ</span>
+<span class="font-label-sm text-label-sm opacity-90">ISO 64 · 1/320s</span>
+</div>
+</div>
+<div class="p-3.5 flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Seleccionada por Mariana</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-medium">Retoque OK</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-1.5 px-2 rounded-lg bg-surface-container-highest text-on-surface font-label-sm text-label-sm hover:bg-surface-variant transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">zoom_in</span>
+<span>Inspeccionar</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-highest text-on-surface hover:text-primary transition-colors" title="Descargar TIFF" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Plate #06 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300">
+<div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Deliberate candid portrait of a female entrepreneur adjusting her tailored earthy wool overcoat, soft diffused window light in Mexico City historic apartment, quiet luxury aesthetic, soft focus depth of field, warm terracotta highlights and deep slate shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjL2mCadPS2adfBH8U8zJiejRIZ6HGecuIAtf86oiWGz9ODaJJYp_1K1tAlilppOp3zrBugS0effEIdyRgbjXTI5Kbol57aWVej2ZvApA2sm6WIGbs23-flCruB2NjcvDdiUwg_71yx9WAAVg_3NuMP5P_gUO1H2I-W7xv_YdrNavtrg81eUK6XkVg6Z_9tTiE2dKlGVv8KfAt6D0YdOftCUPPUDUWTnKSv7QPre1F"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Placa #06</span>
+</div>
+<div class="absolute top-3 right-3 w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-inverse-surface/80 to-transparent flex items-center justify-between text-surface-container-lowest">
+<span class="font-label-sm text-label-sm tracking-wide">RAW_084_014.IIQ</span>
+<span class="font-label-sm text-label-sm opacity-90">ISO 100 · 1/200s</span>
+</div>
+</div>
+<div class="p-3.5 flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Seleccionada por Mariana</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed-variant font-medium">Color Proofing</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-1.5 px-2 rounded-lg bg-surface-container-highest text-on-surface font-label-sm text-label-sm hover:bg-surface-variant transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">zoom_in</span>
+<span>Inspeccionar</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-highest text-on-surface hover:text-primary transition-colors" title="Descargar TIFF" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Plate #08 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300">
+<div class="relative aspect-[3/4] w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Architectural portrait composition showing a woman standing next to a carved stone pillar in a sun-drenched minimalist atelier, subtle breeze moving fine strands of dark hair, soft natural ambient illumination, fine-art editorial photography with muted linen palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNBj-cPRbmVKg2r_RaOLHmWuOoNAr16PBDDKD0umCh_K7caST2Z9gC8daZF9ZyahBsNI2DbUDWvJILyLEYuLDBKOF5oGxvho58PUQIFPLSBD0_iHW1O75lB8SKvhn12-Gj3rRsgfwoEW7skYc8fWWNCycS4nN1rV2xruVxvKyfJP5EiiWOOshGIvQqS4OSN5e6TOdMuE67XegY5O0WPqc_SI44VDsqw46yNLoCzjNb"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Placa #08</span>
+</div>
+<div class="absolute top-3 right-3 w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-inverse-surface/80 to-transparent flex items-center justify-between text-surface-container-lowest">
+<span class="font-label-sm text-label-sm tracking-wide">RAW_084_021.IIQ</span>
+<span class="font-label-sm text-label-sm opacity-90">ISO 64 · 1/400s</span>
+</div>
+</div>
+<div class="p-3.5 flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Seleccionada por Mariana</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-medium">Retoque OK</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-1.5 px-2 rounded-lg bg-surface-container-highest text-on-surface font-label-sm text-label-sm hover:bg-surface-variant transition-colors flex items-center justify-center gap-1" type="button">
+<span class="material-symbols-outlined text-[14px]">zoom_in</span>
+<span>Inspeccionar</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container-highest text-on-surface hover:text-primary transition-colors" title="Descargar TIFF" type="button">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Empty Slot / View All Collector Selections Card -->
+<div class="bg-surface-container-low rounded-xl p-6 flex flex-col items-center justify-center text-center gap-3">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">collections_bookmark</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">+13 fotos más</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">marcadas por la cliente</span>
+</div>
+<button class="mt-2 px-4 py-2 rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md hover:bg-primary hover:text-on-primary transition-colors" type="button">
+              Ver Selección Completa (18)
+            </button>
+</div>
+</div>
+<!-- Master Export Bar at Bottom -->
+<div class="bg-surface-container rounded-xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[22px]">archive</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Generación de Paquete Editorial Master</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Archivos TIFF 16-bit sin compresión + Perfiles ICC embebidos para imprenta</span>
+</div>
+</div>
+<button class="w-full sm:w-auto px-5 py-2.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:opacity-90 shadow-sm transition-all whitespace-nowrap" type="button">
+            Compilar y Descargar (3.4 GB)
+          </button>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

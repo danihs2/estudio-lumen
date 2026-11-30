@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"primary-fixed":"#ffdbcf","on-error-container":"#93000a","on-secondary":"#ffffff","secondary":"#586249","on-primary-fixed":"#380d00","primary":"#9c3f19","on-secondary-fixed-variant":"#414a32","surface-container-high":"#ece7e5","on-primary-container":"#fffbff","surface-container-lowest":"#ffffff","secondary-fixed-dim":"#c0cbac","background":"#fdf8f6","on-error":"#ffffff","tertiary-fixed-dim":"#f7b98e","tertiary-fixed":"#ffdcc5","on-tertiary":"#ffffff","inverse-surface":"#31302f","error":"#ba1a1a","secondary-container":"#dce7c7","on-tertiary-fixed":"#301400","outline-variant":"#ddc0b7","on-surface-variant":"#56423b","inverse-primary":"#ffb59b","error-container":"#ffdad6","surface-variant":"#e6e2df","on-primary":"#ffffff","on-tertiary-fixed-variant":"#673d1b","secondary-fixed":"#dce7c7","outline":"#89726a","surface":"#fdf8f6","primary-fixed-dim":"#ffb59b","on-surface":"#1c1b1a","tertiary":"#80512e","on-background":"#1c1b1a","surface-bright":"#fdf8f6","surface-dim":"#ddd9d7","on-secondary-fixed":"#161e0a","on-primary-fixed-variant":"#7f2b04","primary-container":"#bc572f","inverse-on-surface":"#f4f0ee","surface-container":"#f2edeb","surface-container-highest":"#e6e2df","surface-tint":"#9f411b","on-secondary-container":"#5e684e","tertiary-container":"#9c6944","on-tertiary-container":"#fffbff","surface-container-low":"#f7f3f0"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"2rem","space-xl":"3rem","gutter":"1.5rem","space-md":"1rem","margin-mobile":"1.25rem","space-xs":"0.25rem","gutter-desktop":"2.5rem","gutter-mobile":"1rem","margin-desktop":"4rem","space-sm":"0.5rem","space-lg":"1.75rem"},"fontFamily":{"label-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"display-lg-mobile":["Playfair Display"],"headline-md":["Playfair Display"],"headline-lg":["Playfair Display"],"body-lg":["Plus Jakarta Sans"],"headline-lg-mobile":["Playfair Display"],"headline-sm":["Playfair Display"],"display-lg":["Playfair Display"],"body-md":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"]},"fontSize":{"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.02em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"display-lg-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-md":["26px",{"lineHeight":"34px","fontWeight":"500"}],"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between py-6 px-5"><div class="flex flex-col gap-6"><div class="px-2 flex flex-col gap-1.5"><div class="flex items-center gap-2"><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface">Estudio Lumen</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">· Atelier</span></div><div class="inline-flex items-center gap-1.5 pt-1"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-medium">Panel del Estudio / Backoffice</span></div></div><nav class="flex flex-col gap-1" data-active-classes="bg-surface-container text-primary font-semibold shadow-[0_1px_4px_rgba(44,42,41,0.04)]"><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="trabajos" href="#"><span class="material-symbols-outlined text-[20px]">folder_special</span><span>Trabajos</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="detalle-del-trabajo" href="#"><span class="material-symbols-outlined text-[20px]">auto_stories</span><span>Detalle del Trabajo</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="servicios" href="#"><span class="material-symbols-outlined text-[20px]">photo_camera</span><span>Servicios</span></a><a aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg transition-colors bg-surface-container text-primary font-semibold shadow-[0_1px_4px_rgba(44,42,41,0.04)]" data-path="productos" href="#"><span class="material-symbols-outlined text-[20px]">filter_frames</span><span>Productos</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="clientes" href="#"><span class="material-symbols-outlined text-[20px]">contacts</span><span>Clientes</span></a></nav></div><div class="flex flex-col gap-4 pt-4"><div class="bg-surface-container rounded-xl p-3.5 flex flex-col gap-3"><div class="flex items-center gap-3"><div class="relative"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-primary-container text-[18px]">person</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface-container"></span></div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-on-surface truncate font-semibold">Mariana Valdés</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Directora de Curaduría</span></div></div><a class="w-full flex items-center justify-center gap-2 py-2 px-3 rounded-lg bg-surface-container-lowest text-on-surface font-label-sm text-label-sm tracking-wide hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="sitio-publico" href="#"><span class="material-symbols-outlined text-[16px]">open_in_new</span><span>Vista Cliente</span></a></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/85 backdrop-blur-xl z-40 flex items-center justify-between px-8 shadow-[0_1px_8px_rgba(44,42,41,0.03)]"><div class="flex items-center gap-4 flex-1 max-w-lg"><div class="w-full flex items-center gap-2.5 px-3.5 py-2 rounded-lg bg-surface-container-low text-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">search</span><input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant outline-none border-none" placeholder="Buscar por clave de archivo, obra o coleccionista..." type="text"/></div></div><div class="flex items-center gap-5"><div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low font-label-md text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-[16px]">calendar_today</span><span class="text-on-surface font-medium">Ciclo 2025</span><span class="material-symbols-outlined text-[16px]">expand_more</span></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[20px]">science</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="px-8 py-8 flex flex-col gap-10">
+<!-- Top Bar / Breadcrumb & Status Overview -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-2">
+<div class="flex flex-col gap-2 max-w-2xl">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm uppercase tracking-widest">
+<span>Taller &amp; Manufactura</span>
+<span>/</span>
+<span class="text-primary font-semibold">Catálogo Curatorial</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+          Productos &amp; Objetos Tangibles
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Administra fotolibros artesanales, cajas de contacto de madera noble y soportes de preservación fine art formulados para resistir generaciones.
+        </p>
+</div>
+<div class="flex items-center gap-3 self-start md:self-auto">
+<div class="hidden xl:flex items-center gap-4 px-4 py-2 bg-surface-container rounded-xl">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">4 Activos</span>
+</div>
+<span class="text-outline-variant">|</span>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="font-label-md text-label-md text-on-surface-variant">1 Pausado</span>
+</div>
+</div>
+<button class="group inline-flex items-center gap-2.5 px-6 py-3.5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-sm hover:opacity-90 hover:-translate-y-0.5 transition-all" id="btn-open-new-drawer">
+<span class="material-symbols-outlined text-[20px] transition-transform group-hover:rotate-90">add</span>
+<span>Nuevo Producto / Acabado</span>
+</button>
+</div>
+</div>
+<!-- Editorial Workshop Digest Card & Atelier Stats -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+<div class="lg:col-span-8 bg-surface-container-low rounded-xl p-6 md:p-8 flex flex-col justify-between gap-6 relative overflow-hidden">
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-4 z-10">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm uppercase tracking-widest text-primary font-bold">Protocolo de Conservación</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Criterio Museográfico Hahnemühle &amp; Maderas Certificadas</h2>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[15px] text-primary">verified</span>
+            ISO 9706
+          </span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 z-10 pt-2">
+<div class="bg-surface-container rounded-lg p-4 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Reserva de Papel Lino</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">38 Pliegos</span>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Stock en niveles óptimos</span>
+</div>
+<div class="bg-surface-container rounded-lg p-4 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Parota Estacionada</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">14 Cajas</span>
+<span class="font-body-sm text-body-sm text-secondary font-medium">Secado natural de taller</span>
+</div>
+<div class="bg-surface-container rounded-lg p-4 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Moldura Roble Museo</span>
+<span class="font-headline-sm text-headline-sm text-error">Sin Existencia</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Reabastecimiento: 12 May</span>
+</div>
+</div>
+<!-- Ambient SVG Line Pattern in Background -->
+<svg class="absolute -right-10 -bottom-10 w-72 h-72 text-surface-container-high opacity-40 pointer-events-none" fill="none" viewbox="0 0 200 200">
+<circle cx="100" cy="100" r="80" stroke="currentColor" stroke-dasharray="4 6" stroke-width="1.5"></circle>
+<circle cx="100" cy="100" r="55" stroke="currentColor" stroke-width="1"></circle>
+<circle cx="100" cy="100" r="30" stroke="currentColor" stroke-dasharray="2 4" stroke-width="1.5"></circle>
+</svg>
+</div>
+<div class="lg:col-span-4 bg-primary text-on-primary rounded-xl p-6 md:p-8 flex flex-col justify-between gap-6 shadow-md relative overflow-hidden">
+<div class="flex flex-col gap-2 z-10">
+<span class="font-label-sm uppercase tracking-widest text-primary-fixed opacity-90">Sincronización Cliente</span>
+<h3 class="font-headline-sm text-headline-sm text-on-primary font-normal leading-snug">
+            Experiencia Háptica en Cotizador
+          </h3>
+<p class="font-body-sm text-body-sm text-primary-fixed opacity-80 pt-1 leading-relaxed">
+            Los clientes con sesiones contratadas pueden previsualizar la encuadernación antes de su sesión de selección privada.
+          </p>
+</div>
+<div class="flex items-center justify-between pt-4 z-10">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider">Ratio de Adopción</span>
+<span class="font-headline-md text-headline-md text-on-primary">76.4%</span>
+</div>
+<button class="px-4 py-2 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors shadow-sm" onclick="openEditDrawer('Fotolibro en Lino Artesanal', 'Álbum', '12800', 'Papel Hahnemühle Photo Rag 308g, hilo encerado francés, tapas rígidas forradas en lino crudo belga teñido vegetal.', '18', true)">
+            Auditar Ficha
+          </button>
+</div>
+<div class="absolute -right-6 -top-6 w-32 h-32 bg-primary-container rounded-full blur-2xl opacity-60"></div>
+</div>
+</div>
+<!-- Product Grid & Management Catalog -->
+<div class="flex flex-col gap-6">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Portafolio de Preservación Fílmica</h3>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">5 formatos configurados</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mr-1">Filtrar:</span>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md">Todos</button>
+<button class="px-3 py-1.5 rounded-lg bg-transparent text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-colors">Encuadernación</button>
+<button class="px-3 py-1.5 rounded-lg bg-transparent text-on-surface-variant hover:bg-surface-container font-label-md text-label-md transition-colors">Madera &amp; Marcos</button>
+</div>
+</div>
+<!-- Product Cards Collection -->
+<div class="grid grid-cols-1 gap-4">
+<!-- Item 1: Fotolibro en Lino Artesanal -->
+<div class="bg-surface-container-low rounded-xl p-5 md:p-6 transition-all duration-300 hover:bg-surface-container shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+<div class="flex items-start sm:items-center gap-5 min-w-0">
+<div class="w-20 h-20 sm:w-24 sm:h-24 rounded-lg bg-surface-container-highest flex-shrink-0 overflow-hidden relative shadow-inner">
+<img class="w-full h-full object-cover" data-alt="High-end bespoke handcrafted photography linen art book bound in raw natural oatmeal textured fabric with exposed stitching laying open on an architect wood table in warm studio light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlqUSI1b5QwkkIxDKSq-aASc9RRmTHYlzwA-bC0FBw4cYOuyuCZ0sTPQ0fDps_YIhXktmNXZMT2JWKI1Izf8jukA5yUxcwDp20SRULIPHlI7tUQx5VFqr3m8NAwO5tAlT1asYHmxgeO8D3Kru6lUPHtRPXWFy4FePyJq2AHKSvPRFkAL92a9sk9PIDzbnMo7twjx0U2_ZJL5664iEEy20pnW-wTsRt_KzdwcEttQFL"/>
+</div>
+<div class="flex flex-col gap-1.5 min-w-0">
+<div class="flex flex-wrap items-center gap-2.5">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Fotolibro en Lino Artesanal</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF1E8] text-[#9A4C24] font-label-sm text-label-sm uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+                  Disponible
+                </span>
+<span class="px-2.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Álbum Mayor</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 max-w-2xl">
+                30x30 cm, costura expuesta a la japonesa con hilo encerado, 40 páginas en papel Hahnemühle Photo Rag 308g. Stock de lino crudo y terracota disponible en taller.
+              </p>
+<div class="flex flex-wrap items-center gap-4 pt-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">inventory_2</span>
+                  Lote Lino belga: 18 ejemplares
+                </span>
+<span>•</span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+                  18 días hábiles de encuadernación
+                </span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between lg:justify-end gap-6 border-t lg:border-t-0 border-surface-container-high pt-4 lg:pt-0">
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Precio Sugerido</span>
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">+$12,800 <span class="font-label-md text-label-md font-normal text-on-surface-variant">MXN</span></span>
+</div>
+<div class="flex items-center gap-3">
+<!-- Custom Switch UI -->
+<label class="relative inline-flex items-center cursor-pointer" title="Cambiar Disponibilidad">
+<input checked="" class="sr-only peer" onchange="toggleStatusBadge(this)" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+<button class="p-2.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high hover:text-primary transition-colors" onclick="openEditDrawer('Fotolibro en Lino Artesanal', 'Álbum', '12800', '30x30 cm, costura expuesta a mano, páginas en papel Hahnemühle Photo Rag 308g con apertura 180 plana.', '18', true)" title="Editar especificaciones">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2: Caja de Impresiones Fine Art -->
+<div class="bg-surface-container-low rounded-xl p-5 md:p-6 transition-all duration-300 hover:bg-surface-container shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+<div class="flex items-start sm:items-center gap-5 min-w-0">
+<div class="w-20 h-20 sm:w-24 sm:h-24 rounded-lg bg-surface-container-highest flex-shrink-0 overflow-hidden relative shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Bespoke solid parota wood archival print box holding fine art matted photography prints tied with silk ribbon warm tones studio craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB79AI9IvxD211iFV7O_TlEvfYiRdcHn7edmJR-EtfQl3VHeGVIAuuxD0T55GK0YhX-WYRTcN9eCQwS4in7wszDWBI1-SDWHxqaDXpVtTuNePVN7H4Rc4cZS13LIROvID2LAnL1fEEeBzPSL_t4pT-1Gt5PcV83smeWN2v02H_oJ6EBdL8L55yG6NiJQAshTavsXVcXnyn7ktBl_dPcHa4WAtGnIV1-v5fBkXsoZ3Ct"/>
+</div>
+<div class="flex flex-col gap-1.5 min-w-0">
+<div class="flex flex-wrap items-center gap-2.5">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Caja de Impresiones Fine Art</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF1E8] text-[#9A4C24] font-label-sm text-label-sm uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+                  Disponible
+                </span>
+<span class="px-2.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Estuche Noble</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 max-w-2xl">
+                20 láminas 20x25 cm en caja de madera de parota mexicana recuperada con cierre magnético oculto y cinta extractora de seda japonesa.
+              </p>
+<div class="flex flex-wrap items-center gap-4 pt-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">inventory_2</span>
+                  Madera curada: 14 unidades
+                </span>
+<span>•</span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+                  10 días hábiles
+                </span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between lg:justify-end gap-6 border-t lg:border-t-0 border-surface-container-high pt-4 lg:pt-0">
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Precio Sugerido</span>
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">+$7,400 <span class="font-label-md text-label-md font-normal text-on-surface-variant">MXN</span></span>
+</div>
+<div class="flex items-center gap-3">
+<label class="relative inline-flex items-center cursor-pointer" title="Cambiar Disponibilidad">
+<input checked="" class="sr-only peer" onchange="toggleStatusBadge(this)" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+<button class="p-2.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high hover:text-primary transition-colors" onclick="openEditDrawer('Caja de Impresiones Fine Art', 'Estuche', '7400', 'Madera maciza de parota regional, acabado en cera de abejas orgánica, 20 impresiones en algodón de 310g.', '10', true)" title="Editar especificaciones">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 3: Carpeta de Pruebas de Contacto Analógicas -->
+<div class="bg-surface-container-low rounded-xl p-5 md:p-6 transition-all duration-300 hover:bg-surface-container shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+<div class="flex items-start sm:items-center gap-5 min-w-0">
+<div class="w-20 h-20 sm:w-24 sm:h-24 rounded-lg bg-surface-container-highest flex-shrink-0 overflow-hidden relative shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Traditional darkroom gelatin silver contact sheet prints laid out inside an archival museum acid free preservation portfolio folder with hand calligraphy annotations." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh1jLsZaoIT7Z0OpS9pm542kU0RMWkxK49YllKbAuJ8NGbZ91wkxH7kcD8-RYSWpYuZte5UqAWRsAaTuekcir-tcE15MDyxQhBY-cTtgUUqUWNDXessAN2Z9wm4Sk_kjDR0Gayx5_mBGlcbuueb-KzLCqp73xFgin5povtsEc0Fb1t1V2Ct90iPHe-h4UG3bOMsjO2kcJcXyTZrhMSoUycMzSH4P4mmitsPHSK1bK6"/>
+</div>
+<div class="flex flex-col gap-1.5 min-w-0">
+<div class="flex flex-wrap items-center gap-2.5">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Carpeta de Pruebas de Contacto Analógicas</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF1E8] text-[#9A4C24] font-label-sm text-label-sm uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+                  Disponible
+                </span>
+<span class="px-2.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Edición de Autor</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 max-w-2xl">
+                Edición limitada a 5 pruebas de autor en papel baritado Ilford reveladas químicamente a mano en cuarto oscuro con sello seco del atelier.
+              </p>
+<div class="flex flex-wrap items-center gap-4 pt-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">inventory_2</span>
+                  Química fresca activa: 2 semanas
+                </span>
+<span>•</span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+                  7 días hábiles
+                </span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between lg:justify-end gap-6 border-t lg:border-t-0 border-surface-container-high pt-4 lg:pt-0">
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Precio Sugerido</span>
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">+$4,200 <span class="font-label-md text-label-md font-normal text-on-surface-variant">MXN</span></span>
+</div>
+<div class="flex items-center gap-3">
+<label class="relative inline-flex items-center cursor-pointer" title="Cambiar Disponibilidad">
+<input checked="" class="sr-only peer" onchange="toggleStatusBadge(this)" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+<button class="p-2.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high hover:text-primary transition-colors" onclick="openEditDrawer('Carpeta de Pruebas de Contacto Analógicas', 'Impresión suelta', '4200', '5 copias de contacto en papel baritado brillante, carpeta libre de ácido de 300g con gofrado del estudio.', '7', true)" title="Editar especificaciones">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 4: Archivo Digital Master Puro -->
+<div class="bg-surface-container-low rounded-xl p-5 md:p-6 transition-all duration-300 hover:bg-surface-container shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+<div class="flex items-start sm:items-center gap-5 min-w-0">
+<div class="w-20 h-20 sm:w-24 sm:h-24 rounded-lg bg-surface-container-highest flex-shrink-0 flex items-center justify-center text-primary relative shadow-inner">
+<span class="material-symbols-outlined text-[36px]">cloud_sync</span>
+</div>
+<div class="flex flex-col gap-1.5 min-w-0">
+<div class="flex flex-wrap items-center gap-2.5">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Archivo Digital Master Puro</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF1E8] text-[#9A4C24] font-label-sm text-label-sm uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+                  Disponible
+                </span>
+<span class="px-2.5 py-0.5 rounded-md bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Incluido</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 max-w-2xl">
+                Sin soporte físico. Entrega de negativos digitales TIFF sin compresión en bóveda privada con retención garantizada de 24 meses y perfil de color ProPhoto RGB.
+              </p>
+<div class="flex flex-wrap items-center gap-4 pt-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">cloud_done</span>
+                  Almacenamiento redundante S3
+                </span>
+<span>•</span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+                  Inmediato tras aprobación
+                </span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between lg:justify-end gap-6 border-t lg:border-t-0 border-surface-container-high pt-4 lg:pt-0">
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Precio Sugerido</span>
+<span class="font-headline-md text-headline-md text-secondary font-semibold">Incluido <span class="font-label-md text-label-md font-normal text-on-surface-variant">($0 MXN)</span></span>
+</div>
+<div class="flex items-center gap-3">
+<label class="relative inline-flex items-center cursor-pointer" title="Cambiar Disponibilidad">
+<input checked="" class="sr-only peer" onchange="toggleStatusBadge(this)" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+<button class="p-2.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high hover:text-primary transition-colors" onclick="openEditDrawer('Archivo Digital Master Puro', 'Digital', '0', 'Bóveda en nube AWS, archivos 16-bit TIFF + JPEG web, calibración certificada de color.', '1', true)" title="Editar especificaciones">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 5: Cuadros Enmarcados en Madera de Roble Museo (AGOTADO) -->
+<div class="bg-surface-container-low/75 rounded-xl p-5 md:p-6 transition-all duration-300 hover:bg-surface-container shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-6 opacity-85">
+<div class="flex items-start sm:items-center gap-5 min-w-0">
+<div class="w-20 h-20 sm:w-24 sm:h-24 rounded-lg bg-surface-container-highest flex-shrink-0 overflow-hidden relative shadow-inner grayscale">
+<img class="w-full h-full object-cover" data-alt="Minimalist museum grade oak framed fine art black and white architectural portrait hung in an empty gallery white wall diffused daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBK2Y1W0vFn6teIoVXfVoTST4lHneX8-FWc05zeGuQOnXA1W-FZtRNsv--9GRzw_Xj3qIiUIj2gGuxnJYfrdYlgYvM9vs_0KQJCupLG4NAoNiEnuRYg98rauk-kbegP743i6ECCrKTeoSU-KWyHk9YXV9FVOu-ksHFjN_vTNAm1H9uZngB9ASgOMXHIk3jhdVDlFLUvlCQfN4UEVMUPTWE5OQEo0cw7NrT4tZuehNmc"/>
+</div>
+<div class="flex flex-col gap-1.5 min-w-0">
+<div class="flex flex-wrap items-center gap-2.5">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Cuadros Enmarcados en Madera de Roble Museo</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                  Temporalmente Agotado
+                </span>
+<span class="px-2.5 py-0.5 rounded-md bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Enmarcado</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 max-w-2xl">
+                50x70 cm con cristal antireflejante de museo con protección UV 99%, passepartout de conservación de 8 capas libre de ácido y bastidor de roble certificado.
+              </p>
+<div class="flex flex-wrap items-center gap-4 pt-1 font-label-sm text-label-sm text-error font-medium">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">warning</span>
+                  Espera de embarque maderero: 12 de Mayo
+                </span>
+<span>•</span>
+<span class="flex items-center gap-1.5 text-on-surface-variant font-normal">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+                  25 días hábiles
+                </span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between lg:justify-end gap-6 border-t lg:border-t-0 border-surface-container-high pt-4 lg:pt-0">
+<div class="flex flex-col text-left lg:text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Precio Sugerido</span>
+<span class="font-headline-md text-headline-md text-on-surface font-semibold">+$9,600 <span class="font-label-md text-label-md font-normal text-on-surface-variant">MXN</span></span>
+</div>
+<div class="flex items-center gap-3">
+<label class="relative inline-flex items-center cursor-pointer" title="Cambiar Disponibilidad">
+<input class="sr-only peer" onchange="toggleStatusBadge(this)" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+<button class="p-2.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high hover:text-primary transition-colors" onclick="openEditDrawer('Cuadros Enmarcados en Madera de Roble Museo', 'Enmarcado', '9600', 'Roble blanco importado, cristal True-Vue 99% UV, montaje archival en seco con pH neutro.', '25', false)" title="Editar especificaciones">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Craftsmanship Footer Notice -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-4 p-6 rounded-xl bg-surface-container-low text-on-surface-variant">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[24px] text-tertiary">draw</span>
+<span class="font-body-sm text-body-sm">
+          Cada producto creado se serializa con un certificado de autenticidad firmado y foliado para el archivo del coleccionista.
+        </span>
+</div>
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-on-surface font-semibold whitespace-nowrap">
+        Estudio Lumen Atelier © 2025
+      </span>
+</div>
+</div>
+<!-- Interactive Slide-Over Drawer for Product Configuration -->
+<div class="fixed inset-0 z-50 overflow-hidden pointer-events-none transition-opacity duration-300 opacity-0" id="product-drawer">
+<!-- Backdrop scrim -->
+<div class="absolute inset-0 bg-inverse-surface/40 backdrop-blur-sm transition-opacity opacity-0" id="drawer-backdrop" onclick="closeDrawer()"></div>
+<div class="absolute inset-y-0 right-0 max-w-full flex pl-10 pointer-events-auto">
+<div class="w-screen max-w-xl bg-surface-bright shadow-2xl flex flex-col justify-between transform translate-x-full transition-transform duration-300 ease-out" id="drawer-panel">
+<!-- Drawer Header -->
+<div class="px-8 py-6 bg-surface-container-low flex items-center justify-between">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm uppercase tracking-widest text-primary font-bold">Ficha de Taller</span>
+<h3 class="font-headline-md text-headline-md text-on-surface" id="drawer-title">Configuración de Producto</h3>
+</div>
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" onclick="closeDrawer()">
+<span class="material-symbols-outlined text-[22px]">close</span>
+</button>
+</div>
+<!-- Drawer Body Form -->
+<div class="p-8 flex-1 overflow-y-auto flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Nombre del producto u objeto tangible</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary/20" id="form-name" placeholder="ej. Fotolibro en Cuero y Papel Algodón" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Tipo de Soporte</label>
+<select class="w-full px-4 py-3 rounded-lg bg-surface-container text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary/20" id="form-type">
+<option value="Álbum">Álbum Artesanal</option>
+<option value="Enmarcado">Enmarcado Museo</option>
+<option value="Estuche">Estuche / Caja de Madera</option>
+<option value="Impresión suelta">Impresión Suelta de Colección</option>
+<option value="Digital">Digital Puro</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Precio Sugerido (MXN)</label>
+<div class="relative flex items-center">
+<span class="absolute left-4 text-on-surface-variant font-body-md">$</span>
+<input class="w-full pl-8 pr-4 py-3 rounded-lg bg-surface-container text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary/20" id="form-price" placeholder="12800" type="number"/>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Materiales y Especificaciones de Conservación</label>
+<textarea class="w-full px-4 py-3 rounded-lg bg-surface-container text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-2 focus:ring-primary/20 resize-none" id="form-specs" placeholder="Describe los sustratos, tintas pigmentadas, gramajes de algodón, maderas nobles y sellos de pH neutro..." rows="4"></textarea>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Esta descripción aparecerá en el dossier digital de entrega al cliente.</span>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Tiempo de manufactura artesanal (Días hábiles)</label>
+<div class="flex items-center gap-3">
+<input class="w-32 px-4 py-3 rounded-lg bg-surface-container text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary/20" id="form-days" placeholder="15" type="number"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">días promedio para despacho o entrega en atelier</span>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container flex items-center justify-between gap-4">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Disponible para cotización en solicitud</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Mostrar este formato como opcional en el cotizador cliente</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" id="form-quote-switch" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Decorative Preview Tag -->
+<div class="p-4 rounded-xl bg-primary-fixed/20 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">auto_awesome</span>
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-label-md text-primary font-semibold">Garantía de Atelier</span>
+<span class="font-body-sm text-body-sm text-on-surface">
+                Toda modificación se reflejará instantáneamente en las cotizaciones activas no emitidas.
+              </span>
+</div>
+</div>
+</div>
+<!-- Drawer Footer -->
+<div class="px-8 py-5 bg-surface-container-low flex items-center justify-end gap-3">
+<button class="px-5 py-2.5 rounded-lg bg-transparent text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors" onclick="closeDrawer()" type="button">
+            Cancelar
+          </button>
+<button class="px-6 py-2.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md shadow-sm hover:opacity-90 hover:-translate-y-0.5 transition-all flex items-center gap-2" onclick="saveProductForm()" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Guardar Producto</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Notification Toast -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none flex items-center gap-3 px-5 py-3.5 rounded-xl bg-inverse-surface text-inverse-on-surface shadow-xl" id="toast">
+<span class="material-symbols-outlined text-[20px] text-secondary-fixed">check_circle</span>
+<span class="font-label-md text-label-md" id="toast-message">Actualización guardada correctamente</span>
+</div>
+<script>
+    const drawer = document.getElementById('product-drawer');
+    const drawerBackdrop = document.getElementById('drawer-backdrop');
+    const drawerPanel = document.getElementById('drawer-panel');
+    const toast = document.getElementById('toast');
+    const toastMessage = document.getElementById('toast-message');
+
+    function openEditDrawer(name, type, price, specs, days, available) {
+      document.getElementById('drawer-title').textContent = 'Configurar: ' + name;
+      document.getElementById('form-name').value = name || '';
+      document.getElementById('form-type').value = type || 'Álbum';
+      document.getElementById('form-price').value = price || '';
+      document.getElementById('form-specs').value = specs || '';
+      document.getElementById('form-days').value = days || '14';
+      document.getElementById('form-quote-switch').checked = !!available;
+
+      showDrawer();
+    }
+
+    document.getElementById('btn-open-new-drawer').addEventListener('click', () => {
+      document.getElementById('drawer-title').textContent = 'Nuevo Producto / Acabado';
+      document.getElementById('form-name').value = '';
+      document.getElementById('form-type').value = 'Álbum';
+      document.getElementById('form-price').value = '';
+      document.getElementById('form-specs').value = '';
+      document.getElementById('form-days').value = '15';
+      document.getElementById('form-quote-switch').checked = true;
+
+      showDrawer();
+    });
+
+    function showDrawer() {
+      drawer.classList.remove('pointer-events-none');
+      drawer.classList.add('opacity-100');
+      drawerBackdrop.classList.add('opacity-100');
+      drawerPanel.classList.remove('translate-x-full');
+    }
+
+    function closeDrawer() {
+      drawerPanel.classList.add('translate-x-full');
+      drawerBackdrop.classList.remove('opacity-100');
+      setTimeout(() => {
+        drawer.classList.add('pointer-events-none');
+        drawer.classList.remove('opacity-100');
+      }, 300);
+    }
+
+    function saveProductForm() {
+      const name = document.getElementById('form-name').value.trim() || 'Objeto Tangible';
+      closeDrawer();
+      triggerToast('"' + name + '" ha sido actualizado en el catálogo.');
+    }
+
+    function toggleStatusBadge(checkbox) {
+      const card = checkbox.closest('.bg-surface-container-low, .bg-surface-container-low\\/75');
+      const badge = card ? card.querySelector('.inline-flex.rounded-full') : null;
+      
+      if (checkbox.checked) {
+        if (badge) {
+          badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF1E8] text-[#9A4C24] font-label-sm text-label-sm uppercase tracking-wider';
+          badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span> Disponible';
+        }
+        triggerToast('Producto habilitado para solicitud.');
+      } else {
+        if (badge) {
+          badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm uppercase tracking-wider font-semibold';
+          badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-error"></span> Pausado';
+        }
+        triggerToast('Producto deshabilitado temporalmente.');
+      }
+    }
+
+    function triggerToast(text) {
+      toastMessage.textContent = text;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('translate-y-0', 'opacity-100');
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 3400);
+    }
+  </script>
+</div></main></div></body></html>

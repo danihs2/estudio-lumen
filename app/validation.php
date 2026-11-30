@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+function valid_email(string $email): bool
+{
+    return strlen($email) <= 254 && filter_var($email, FILTER_VALIDATE_EMAIL) !== false;
+}
+
+function valid_password(string $password): bool
+{
+    return strlen($password) >= 8 && strlen($password) <= 72 && !str_contains($password, "\0");
+}

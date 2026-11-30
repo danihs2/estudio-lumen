@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"primary-fixed":"#ffdbcf","on-error-container":"#93000a","on-secondary":"#ffffff","secondary":"#586249","on-primary-fixed":"#380d00","primary":"#9c3f19","on-secondary-fixed-variant":"#414a32","surface-container-high":"#ece7e5","on-primary-container":"#fffbff","surface-container-lowest":"#ffffff","secondary-fixed-dim":"#c0cbac","background":"#fdf8f6","on-error":"#ffffff","tertiary-fixed-dim":"#f7b98e","tertiary-fixed":"#ffdcc5","on-tertiary":"#ffffff","inverse-surface":"#31302f","error":"#ba1a1a","secondary-container":"#dce7c7","on-tertiary-fixed":"#301400","outline-variant":"#ddc0b7","on-surface-variant":"#56423b","inverse-primary":"#ffb59b","error-container":"#ffdad6","surface-variant":"#e6e2df","on-primary":"#ffffff","on-tertiary-fixed-variant":"#673d1b","secondary-fixed":"#dce7c7","outline":"#89726a","surface":"#fdf8f6","primary-fixed-dim":"#ffb59b","on-surface":"#1c1b1a","tertiary":"#80512e","on-background":"#1c1b1a","surface-bright":"#fdf8f6","surface-dim":"#ddd9d7","on-secondary-fixed":"#161e0a","on-primary-fixed-variant":"#7f2b04","primary-container":"#bc572f","inverse-on-surface":"#f4f0ee","surface-container":"#f2edeb","surface-container-highest":"#e6e2df","surface-tint":"#9f411b","on-secondary-container":"#5e684e","tertiary-container":"#9c6944","on-tertiary-container":"#fffbff","surface-container-low":"#f7f3f0"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"2rem","space-xl":"3rem","gutter":"1.5rem","space-md":"1rem","margin-mobile":"1.25rem","space-xs":"0.25rem","gutter-desktop":"2.5rem","gutter-mobile":"1rem","margin-desktop":"4rem","space-sm":"0.5rem","space-lg":"1.75rem"},"fontFamily":{"label-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"display-lg-mobile":["Playfair Display"],"headline-md":["Playfair Display"],"headline-lg":["Playfair Display"],"body-lg":["Plus Jakarta Sans"],"headline-lg-mobile":["Playfair Display"],"headline-sm":["Playfair Display"],"display-lg":["Playfair Display"],"body-md":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"]},"fontSize":{"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.02em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"display-lg-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-md":["26px",{"lineHeight":"34px","fontWeight":"500"}],"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low z-50 flex flex-col justify-between py-6 px-5"><div class="flex flex-col gap-6"><div class="px-2 flex flex-col gap-1.5"><div class="flex items-center gap-2"><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface">Estudio Lumen</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">· Atelier</span></div><div class="inline-flex items-center gap-1.5 pt-1"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-medium">Panel del Estudio / Backoffice</span></div></div><nav class="flex flex-col gap-1" data-active-classes="bg-surface-container text-primary font-semibold shadow-[0_1px_4px_rgba(44,42,41,0.04)]"><a aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg transition-colors bg-surface-container text-primary font-semibold shadow-[0_1px_4px_rgba(44,42,41,0.04)]" data-path="trabajos" href="#"><span class="material-symbols-outlined text-[20px]">folder_special</span><span>Trabajos</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="detalle-del-trabajo" href="#"><span class="material-symbols-outlined text-[20px]">auto_stories</span><span>Detalle del Trabajo</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="servicios" href="#"><span class="material-symbols-outlined text-[20px]">photo_camera</span><span>Servicios</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="productos" href="#"><span class="material-symbols-outlined text-[20px]">filter_frames</span><span>Productos</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="clientes" href="#"><span class="material-symbols-outlined text-[20px]">contacts</span><span>Clientes</span></a></nav></div><div class="flex flex-col gap-4 pt-4"><div class="bg-surface-container rounded-xl p-3.5 flex flex-col gap-3"><div class="flex items-center gap-3"><div class="relative"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-primary-container text-[18px]">person</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface-container"></span></div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-on-surface truncate font-semibold">Mariana Valdés</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Directora de Curaduría</span></div></div><a class="w-full flex items-center justify-center gap-2 py-2 px-3 rounded-lg bg-surface-container-lowest text-on-surface font-label-sm text-label-sm tracking-wide hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="sitio-publico" href="#"><span class="material-symbols-outlined text-[16px]">open_in_new</span><span>Vista Cliente</span></a></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/85 backdrop-blur-xl z-40 flex items-center justify-between px-8 shadow-[0_1px_8px_rgba(44,42,41,0.03)]"><div class="flex items-center gap-4 flex-1 max-w-lg"><div class="w-full flex items-center gap-2.5 px-3.5 py-2 rounded-lg bg-surface-container-low text-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-on-surface-variant">search</span><input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant outline-none border-none" placeholder="Buscar por clave de archivo, obra o coleccionista..." type="text"/></div></div><div class="flex items-center gap-5"><div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low font-label-md text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-[16px]">calendar_today</span><span class="text-on-surface font-medium">Ciclo 2025</span><span class="material-symbols-outlined text-[16px]">expand_more</span></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[20px]">science</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="px-8 py-8 flex flex-col gap-8 max-w-[1400px] mx-auto w-full">
+<!-- Top Action & Editorial Title Bar -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-2">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Catálogo de Sesiones</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Temporada 2024–2025</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Gestión de Trabajos &amp; Proyectos</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          Supervisa sesiones fotográficas, estados de curaduría, selección de clientes y entregas finales bajo el estándar de preservación Lumen.
+        </p>
+</div>
+<div class="flex items-center gap-3">
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span class="font-label-md text-label-md">Exportar Registro</span>
+</button>
+<button class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-primary text-on-primary hover:bg-primary-container shadow-md transition-all hover:-translate-y-0.5" id="btn-nuevo-trabajo">
+<span class="material-symbols-outlined text-[20px]">add_photo_alternate</span>
+<span class="font-label-lg text-label-lg font-semibold tracking-wide">+ Registrar Nuevo Trabajo</span>
+</button>
+</div>
+</div>
+<!-- Editorial Studio Metric Cards (No harsh borders, warm paper tones) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="absolute -right-4 -top-4 w-20 h-20 rounded-full bg-primary/5 group-hover:scale-125 transition-transform duration-500"></div>
+<div class="flex items-center justify-between z-10">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Total Proyectos</span>
+<span class="material-symbols-outlined text-primary text-[20px]">collections_bookmark</span>
+</div>
+<div class="mt-4 flex items-baseline justify-between z-10">
+<span class="font-headline-lg text-headline-lg text-on-surface">28</span>
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span> +3 este mes
+          </span>
+</div>
+<div class="mt-2 text-on-surface-variant font-body-sm text-body-sm z-10">Activos en ciclo de producción</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="absolute -right-4 -top-4 w-20 h-20 rounded-full bg-primary/10 group-hover:scale-125 transition-transform duration-500"></div>
+<div class="flex items-center justify-between z-10">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">En Selección</span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm font-bold">Activo</span>
+</div>
+</div>
+<div class="mt-4 flex items-baseline justify-between z-10">
+<span class="font-headline-lg text-headline-lg text-primary">08</span>
+<span class="font-label-sm text-label-sm text-primary font-medium">Galerías abiertas</span>
+</div>
+<div class="mt-2 text-on-surface-variant font-body-sm text-body-sm z-10">Pendientes de confirmación de pliegos</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="absolute -right-4 -top-4 w-20 h-20 rounded-full bg-secondary/10 group-hover:scale-125 transition-transform duration-500"></div>
+<div class="flex items-center justify-between z-10">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Por Entregar / Listos</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">verified</span>
+</div>
+<div class="mt-4 flex items-baseline justify-between z-10">
+<span class="font-headline-lg text-headline-lg text-secondary">05</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Empaque y archivo</span>
+</div>
+<div class="mt-2 text-on-surface-variant font-body-sm text-body-sm z-10">Cajas de lino preparadas en atelier</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="absolute -right-4 -top-4 w-20 h-20 rounded-full bg-surface-container-high group-hover:scale-125 transition-transform duration-500"></div>
+<div class="flex items-center justify-between z-10">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Nuevas Solicitudes</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">mail</span>
+</div>
+<div class="mt-4 flex items-baseline justify-between z-10">
+<span class="font-headline-lg text-headline-lg text-on-surface">04</span>
+<span class="font-label-sm text-label-sm text-outline font-medium">Sin agendar</span>
+</div>
+<div class="mt-2 text-on-surface-variant font-body-sm text-body-sm z-10">Cotizaciones y moodboards recibidos</div>
+</div>
+</div>
+<!-- Filter & Control Deck -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-4">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+<!-- Status Tabs (Segmented Control) -->
+<div class="inline-flex p-1 rounded-lg bg-surface-container-low max-w-full overflow-x-auto">
+<button class="tab-filter-btn px-4 py-1.5 rounded font-label-md text-label-md font-semibold transition-all bg-surface-container-lowest text-primary shadow-sm whitespace-nowrap" data-filter="todos">
+            Todos <span class="ml-1 opacity-70">28</span>
+</button>
+<button class="tab-filter-btn px-4 py-1.5 rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all whitespace-nowrap" data-filter="solicitado">
+            Solicitado <span class="ml-1 opacity-70">4</span>
+</button>
+<button class="tab-filter-btn px-4 py-1.5 rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all whitespace-nowrap" data-filter="en-seleccion">
+            En selección <span class="ml-1 opacity-70">8</span>
+</button>
+<button class="tab-filter-btn px-4 py-1.5 rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all whitespace-nowrap" data-filter="seleccion-confirmada">
+            Selección confirmada <span class="ml-1 opacity-70">11</span>
+</button>
+<button class="tab-filter-btn px-4 py-1.5 rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all whitespace-nowrap" data-filter="listo">
+            Listo <span class="ml-1 opacity-70">5</span>
+</button>
+</div>
+<!-- Secondary Controls: Search, Discipline Filter, Range -->
+<div class="flex flex-wrap sm:flex-nowrap items-center gap-3">
+<div class="relative flex-1 sm:w-64">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-2.5">search</span>
+<input class="w-full pl-9 pr-3 py-2 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant outline-none focus:bg-surface-container transition-colors" id="filter-search" placeholder="Folio (#LUM) o cliente..." type="text"/>
+</div>
+<div class="relative">
+<select class="appearance-none pl-3 pr-8 py-2 rounded-lg bg-surface-container-low font-label-md text-label-md text-on-surface outline-none cursor-pointer hover:bg-surface-container transition-colors" id="filter-disciplina">
+<option value="">Todas las disciplinas</option>
+<option value="Retrato Fine Art">Retrato Fine Art</option>
+<option value="Editorial Nupcial">Editorial Nupcial</option>
+<option value="Bodegón &amp; Joyería">Bodegón &amp; Joyería</option>
+<option value="Arquitectura Interior">Arquitectura Interior</option>
+<option value="Retrato de Autor">Retrato de Autor</option>
+</select>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant absolute right-2.5 top-2.5 pointer-events-none">expand_more</span>
+</div>
+<button class="p-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" title="Filtrar por fecha">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Curatorial Work List Table View -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
+<th class="py-3.5 px-6 font-semibold">Folio &amp; Proyecto</th>
+<th class="py-3.5 px-6 font-semibold">Cliente</th>
+<th class="py-3.5 px-6 font-semibold">Disciplina</th>
+<th class="py-3.5 px-6 font-semibold">Fecha Sesión</th>
+<th class="py-3.5 px-6 font-semibold">Estado de Curaduría</th>
+<th class="py-3.5 px-6 font-semibold">Galería / Pruebas</th>
+<th class="py-3.5 px-6 font-semibold text-right">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface" id="tabla-proyectos">
+<!-- ROW 1: Mariana Sotomayor (En Selección) -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors" data-disciplina="Retrato Fine Art" data-status="en-seleccion">
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-primary tracking-widest">#LUM-2024-089</span>
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight group-hover:text-primary transition-colors">Retratos Mariana Sotomayor</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">35 negativos escaneados</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-cover bg-center overflow-hidden flex-shrink-0" data-alt="A soft light minimalist studio portrait of an elegant woman with delicate features, warm tones, natural linen wardrobe, fine art photography style" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAxdrsyuj9DN8Uv4gT1ib6IroR_POb8l4o5hPBstSneekNxQiu2lFLV74d3JjhZphCQmi6YK84UpmLN-Qhvbo4kc1YnUVxu86JclTDtWx7zUwLUIJ_bVe5RQNrk-M081dN2OwEKke3VRBkcoegjLXb09FBQztcsjIgBxLmcpgjGokOGWVk5x-dRzZVilRi0MoVm-WligEBgBWqtOW0tYBjOeDVgn1YE17NvYJj5hbbv')"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Mariana Sotomayor</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">m.sotomayor@estudiocreativo.mx</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-tertiary">portrait</span>
+<span>Retrato Fine Art</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface">14 Oct 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Luz natural Atelier</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col gap-1.5 w-44">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed/60 text-primary w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider">En selección</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>18 de 35 elegidas</span>
+<span class="font-semibold text-primary">51%</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-500" style="width: 51%"></div>
+</div>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container font-label-sm text-label-sm text-secondary font-medium">
+<span class="material-symbols-outlined text-[15px]">lock_open</span>
+<span>Activa (Privada)</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle text-right">
+<div class="flex items-center justify-end gap-2">
+<a class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm tracking-wide transition-colors" data-path="detalle-del-trabajo" href="#">
+<span>Ver Detalle</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+<button class="row-menu-btn p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors relative" data-id="lum-089">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 2: Boda Mariana & Carlos (Selección Confirmada) -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors" data-disciplina="Editorial Nupcial" data-status="seleccion-confirmada">
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-outline tracking-widest">#LUM-2024-074</span>
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight group-hover:text-primary transition-colors">Boda Mariana &amp; Carlos</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Hacienda San José · 240 tomas</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-cover bg-center overflow-hidden flex-shrink-0" data-alt="An intimate black and white portrait of a newlywed couple in soft natural daylight, laughing gently, high contrast fine art monochrome tone" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAlNP7IIPYyKw7m-5VI-rwTvDOVI2nBVTHICXkibsSP9mVGvJIJmjHj-BacSdc2u0RtzFGiD7L0yG8w_vG-W5aOELpT6omnYwWZfu9jFeUmMmyJPR4fFGpNBK6yLIT3e-f9N2RS42CUn9gQLq6G4bRfuM6RQXcS_a_UgbHq576WicbPCuy3p0br1CeadmJukXE1bcIWTZ8u-f31MljJZzKUN_O6FSIWFT_qacEOemuM')"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Carlos de la Peña</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">carlos.delap@vallecapital.com</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-tertiary">celebration</span>
+<span>Editorial Nupcial</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface">28 Sep 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Cobertura Completa</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col gap-1 w-44">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container/80 text-on-secondary-fixed font-semibold w-fit">
+<span class="material-symbols-outlined text-[14px]">done_all</span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider">Selección confirmada</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">60 tomas elegidas para libro</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container font-label-sm text-label-sm text-secondary font-medium">
+<span class="material-symbols-outlined text-[15px]">lock</span>
+<span>En Retoque / Aprobada</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle text-right">
+<div class="flex items-center justify-end gap-2">
+<a class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm tracking-wide transition-colors" data-path="detalle-del-trabajo" href="#">
+<span>Ver Detalle</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+<button class="row-menu-btn p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors relative" data-id="lum-074">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 3: Campaña Joyería Botánica (Listo / Entregado) -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors" data-disciplina="Bodegón &amp; Joyería" data-status="listo">
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-secondary tracking-widest">#LUM-2024-061</span>
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight group-hover:text-primary transition-colors">Campaña Joyería Botánica</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Editorial comercial · 18 pliegos</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-cover bg-center overflow-hidden flex-shrink-0" data-alt="Artistic macro photography of textured gold jewelry resting on dried eucalyptus leaf and clay surface, warm studio lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDdyx9hwvq50k5tmPAAJtqlCI8VpbmMkL09PuuIVFkK3HPGyrN3aH81D4B64p9kNm4MC2PcP6CfbxM6-ZVsTXwmoeWE9NISUf-jLcaAKlmoowUCJt_S8PqwuZBdwB2-ueewLxg2vR_FKnJuww40nuWXjYt5bTVGQ4uURDNH-XAIu9ikURzEDWFbCPsVL7SArGR7WTONm569YcuOHAkqDER7o5omfPVI_a055LQJtFRn')"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Sofía Alcocer</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">contacto@botanicaorfebre.com</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-tertiary">diamond</span>
+<span>Bodegón &amp; Joyería</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface">11 Sep 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">En Set Atelier</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col gap-1 w-44">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary text-on-secondary font-semibold w-fit">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider">Listo</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">TIFF + Cajas de algodón</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container font-label-sm text-label-sm text-primary font-medium">
+<span class="material-symbols-outlined text-[15px]">download_for_offline</span>
+<span>Entregado / Descargable</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle text-right">
+<div class="flex items-center justify-end gap-2">
+<a class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm tracking-wide transition-colors" data-path="detalle-del-trabajo" href="#">
+<span>Ver Detalle</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+<button class="row-menu-btn p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors relative" data-id="lum-061">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 4: Retratos Colección 2024 / Auteur (En Selección) -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors" data-disciplina="Retrato de Autor" data-status="en-seleccion">
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-primary tracking-widest">#LUM-2024-092</span>
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight group-hover:text-primary transition-colors">Retratos Colección 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Serie Monocroma 120mm</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-cover bg-center overflow-hidden flex-shrink-0" data-alt="Chiaroscuro studio portrait of a distinguished architect with round spectacles, dramatic lighting, deep shadows, fine art silver gelatin tone" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDTJ3HhiYpDPpMCRMaxr7a_c2aPBzU1iHAPADwkQFxIbSkllgmlCNubUSZNxWNcq-fKdmgdYDYMx7XhdFCCBxEKh4IDy_GN1oFb1XYLEbOw1oLrWaZGIaOYGIL5CQ1gLwcT2tjmXyJgiYOpWlPMzKf4daFAWwN6HyQk-CuNbpWCGWF3Fnk9vMELh0UzDixDp0a9JCoE39d2-itDdbKVRSivdlKH8qjuuTUl9uq8U7PQ')"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Arq. Rodrigo Obregón</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">robregon@tallerobregon.com</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-tertiary">camera_roll</span>
+<span>Retrato de Autor</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface">22 Oct 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Cámara Hasselblad 500C</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col gap-1.5 w-44">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed/60 text-primary w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider">En selección</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>6 de 24 elegidas</span>
+<span class="font-semibold text-primary">25%</span>
+</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-500" style="width: 25%"></div>
+</div>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container font-label-sm text-label-sm text-secondary font-medium">
+<span class="material-symbols-outlined text-[15px]">lock_open</span>
+<span>Activa (Expira en 4d)</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle text-right">
+<div class="flex items-center justify-end gap-2">
+<a class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm tracking-wide transition-colors" data-path="detalle-del-trabajo" href="#">
+<span>Ver Detalle</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+<button class="row-menu-btn p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors relative" data-id="lum-092">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 5: Casa Barragán Pedregal (Selección Confirmada) -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors" data-disciplina="Arquitectura Interior" data-status="seleccion-confirmada">
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-outline tracking-widest">#LUM-2024-055</span>
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight group-hover:text-primary transition-colors">Residencia Pedregal</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Monografía de arquitectura · 42 fotos</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-cover bg-center overflow-hidden flex-shrink-0" data-alt="Architectural detail of warm ochre volcanic stone walls with dramatic sunlight casting shadows inside a minimalist Mexican courtyard" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB8qlBKAMpJCW6gDLrt3Goo5vNMfhJe_GlQU9HGpGPcW__MC6UyUK62fKOVxYCNp-V6oH1kJKgq6X7h6BZzP-1TH3Phuc239QXpMydxNomHiWSiPKNCmseHwxKyu5F--ZjFzRSNhHLboTIGicXUkIpMWrYDrLm-rvNmPDaPrZ6pJQ3Hq_Bsp9HjPNxkLDv53uSIaKV47SYezs4dA-hXP7eDvzl_glq5angTohrZOd2K')"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Lucía Morales S.</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">lmorales@arquitecturalm.mx</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-tertiary">apartment</span>
+<span>Arquitectura Interior</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface">19 Ago 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Luz dorada 17:00h</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col gap-1 w-44">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container/80 text-on-secondary-fixed font-semibold w-fit">
+<span class="material-symbols-outlined text-[14px]">done_all</span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider">Selección confirmada</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">24 tomas para publicación</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container font-label-sm text-label-sm text-secondary font-medium">
+<span class="material-symbols-outlined text-[15px]">lock</span>
+<span>Cerrada para Impresión</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle text-right">
+<div class="flex items-center justify-end gap-2">
+<a class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm tracking-wide transition-colors" data-path="detalle-del-trabajo" href="#">
+<span>Ver Detalle</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+<button class="row-menu-btn p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors relative" data-id="lum-055">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 6: Familia Garza Terán (Solicitado / Nueva) -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors" data-disciplina="Retrato Fine Art" data-status="solicitado">
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold text-on-surface-variant tracking-widest">#LUM-2024-103</span>
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight group-hover:text-primary transition-colors">Retrato Familiar Garza Terán</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sesión en exterior · Rancho La Calera</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant font-label-sm text-label-sm font-bold">
+                    GT
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md font-semibold text-on-surface truncate">Eugenio Garza</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">eugeniog@garzateran.mx</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-tertiary">groups</span>
+<span>Retrato Fine Art</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface">15 Nov 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Agendada por confirmar</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="flex flex-col gap-1 w-44">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-semibold w-fit">
+<span class="material-symbols-outlined text-[14px]">pending_actions</span>
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider">Solicitado</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Esperando anticipo</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-surface-container-low font-label-sm text-label-sm text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-[15px]">pending</span>
+<span>Borrador (Sin pruebas)</span>
+</div>
+</td>
+<td class="py-4 px-6 align-middle text-right">
+<div class="flex items-center justify-end gap-2">
+<a class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm tracking-wide transition-colors" data-path="detalle-del-trabajo" href="#">
+<span>Ver Detalle</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+<button class="row-menu-btn p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors relative" data-id="lum-103">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination & Status Legend Footer -->
+<div class="p-4 bg-surface-container-low/60 flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-6 font-label-sm text-label-sm text-on-surface-variant">
+<span>Mostrando 6 de 28 trabajos registrados</span>
+<div class="hidden md:flex items-center gap-4">
+<span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-primary"></span> En selección</span>
+<span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-secondary"></span> Listo / Entregado</span>
+<span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-outline-variant"></span> Solicitado</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="p-1.5 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-on-surface disabled:opacity-40 transition-colors" disabled="">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-semibold flex items-center justify-center">1</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest text-on-surface font-label-sm text-label-sm hover:bg-surface-container transition-colors flex items-center justify-center">2</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-lowest text-on-surface font-label-sm text-label-sm hover:bg-surface-container transition-colors flex items-center justify-center">3</button>
+<button class="p-1.5 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Editorial Atelier Insight Box (Bottom) -->
+<div class="bg-surface-container rounded-xl p-6 flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">local_shipping</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Impresión Fine Art &amp; Despacho de Pliegos</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            3 colecciones confirmadas están listas para transferencia a papeles de algodón Hahnemühle Photo Rag 308g.
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-3 w-full md:w-auto justify-end">
+<button class="px-4 py-2 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors shadow-sm whitespace-nowrap">
+          Ver Cola de Impresión
+        </button>
+</div>
+</div>
+</div>
+<!-- Floating Contextual Menu Template (Operated via JS) -->
+<div class="hidden fixed z-50 bg-surface-container-lowest rounded-xl shadow-xl p-2 w-56 flex-col gap-1 text-on-surface" id="row-actions-menu">
+<button class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg font-label-md text-label-md text-left hover:bg-surface-container transition-colors menu-copy-link">
+<span class="material-symbols-outlined text-[18px] text-primary">link</span>
+<span>Copiar enlace de galería</span>
+</button>
+<button class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg font-label-md text-label-md text-left hover:bg-surface-container transition-colors menu-reminder">
+<span class="material-symbols-outlined text-[18px] text-tertiary">send</span>
+<span>Enviar recordatorio cliente</span>
+</button>
+<button class="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg font-label-md text-label-md text-left hover:bg-surface-container transition-colors menu-download">
+<span class="material-symbols-outlined text-[18px] text-secondary">cloud_download</span>
+<span>Descargar hoja de contacto</span>
+</button>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none bg-inverse-surface text-inverse-on-surface px-4 py-3 rounded-lg shadow-xl flex items-center gap-3 font-label-md text-label-md" id="studio-toast">
+<span class="material-symbols-outlined text-[20px] text-primary-fixed-dim" id="toast-icon">check_circle</span>
+<span id="toast-message">Acción completada con éxito</span>
+</div>
+<!-- Modal Registrar Nuevo Trabajo -->
+<div class="fixed inset-0 z-50 bg-on-surface/40 backdrop-blur-sm hidden items-center justify-center p-4" id="modal-nuevo-trabajo">
+<div class="bg-surface-container-lowest rounded-xl shadow-2xl max-w-lg w-full p-6 flex flex-col gap-5 overflow-hidden">
+<div class="flex items-center justify-between pb-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Atelier · Registro</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Registrar Nuevo Trabajo</h2>
+</div>
+<button class="p-1 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" id="btn-cerrar-modal">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-4">
+<div>
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant block mb-1">Nombre del Proyecto</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container font-body-sm text-body-sm text-on-surface outline-none focus:bg-surface-container-high transition-colors" placeholder="Ej. Retratos Editorial Colección Ocre" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div>
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant block mb-1">Cliente</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container font-body-sm text-body-sm text-on-surface outline-none focus:bg-surface-container-high transition-colors" placeholder="Nombre completo" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant block mb-1">Correo Electrónico</label>
+<input class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container font-body-sm text-body-sm text-on-surface outline-none focus:bg-surface-container-high transition-colors" placeholder="cliente@correo.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div>
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant block mb-1">Disciplina</label>
+<select class="w-full px-3 py-2.5 rounded-lg bg-surface-container font-label-md text-label-md text-on-surface outline-none cursor-pointer">
+<option>Retrato Fine Art</option>
+<option>Editorial Nupcial</option>
+<option>Bodegón &amp; Joyería</option>
+<option>Arquitectura Interior</option>
+<option>Retrato de Autor</option>
+</select>
+</div>
+<div>
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant block mb-1">Fecha de Sesión</label>
+<input class="w-full px-3 py-2 rounded-lg bg-surface-container font-body-sm text-body-sm text-on-surface outline-none" type="date"/>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-end gap-3 pt-3">
+<button class="px-4 py-2 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors" id="btn-cancelar-modal">
+          Cancelar
+        </button>
+<button class="px-5 py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-colors shadow-sm" id="btn-guardar-trabajo">
+          Crear Folio &amp; Archivo
+        </button>
+</div>
+</div>
+</div>
+<script>
+    (function initTrabajosView() {
+      // Elements
+      const filterBtns = document.querySelectorAll('.tab-filter-btn');
+      const searchInput = document.getElementById('filter-search');
+      const disciplinaSelect = document.getElementById('filter-disciplina');
+      const rows = document.querySelectorAll('#tabla-proyectos tr');
+      const rowMenu = document.getElementById('row-actions-menu');
+      const toast = document.getElementById('studio-toast');
+      const toastMessage = document.getElementById('toast-message');
+      const modal = document.getElementById('modal-nuevo-trabajo');
+      const btnNuevo = document.getElementById('btn-nuevo-trabajo');
+      const btnCerrarModal = document.getElementById('btn-cerrar-modal');
+      const btnCancelarModal = document.getElementById('btn-cancelar-modal');
+      const btnGuardarTrabajo = document.getElementById('btn-guardar-trabajo');
+
+      let currentStatusFilter = 'todos';
+
+      // Filtering Logic
+      function applyFilters() {
+        const query = (searchInput.value || '').toLowerCase().trim();
+        const selectedDiscipline = (disciplinaSelect.value || '').toLowerCase().trim();
+
+        rows.forEach(row => {
+          const status = row.getAttribute('data-status');
+          const discipline = (row.getAttribute('data-disciplina') || '').toLowerCase();
+          const rowText = row.innerText.toLowerCase();
+
+          const matchesStatus = (currentStatusFilter === 'todos') || (status === currentStatusFilter);
+          const matchesQuery = !query || rowText.includes(query);
+          const matchesDiscipline = !selectedDiscipline || discipline === selectedDiscipline;
+
+          if (matchesStatus && matchesQuery && matchesDiscipline) {
+            row.style.display = '';
+          } else {
+            row.style.display = 'none';
+          }
+        });
+      }
+
+      // Tab Buttons interaction
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => {
+            b.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm', 'font-semibold');
+            b.classList.add('text-on-surface-variant');
+          });
+          btn.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm', 'font-semibold');
+          btn.classList.remove('text-on-surface-variant');
+          
+          currentStatusFilter = btn.getAttribute('data-filter');
+          applyFilters();
+        });
+      });
+
+      // Search & select input listeners
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilters);
+      }
+      if (disciplinaSelect) {
+        disciplinaSelect.addEventListener('change', applyFilters);
+      }
+
+      // Contextual Action Menu
+      let currentActiveId = null;
+      document.querySelectorAll('.row-menu-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const rect = btn.getBoundingClientRect();
+          currentActiveId = btn.getAttribute('data-id');
+          
+          rowMenu.style.top = (rect.bottom + window.scrollY + 6) + 'px';
+          rowMenu.style.left = (rect.right - 224) + 'px';
+          rowMenu.classList.remove('hidden');
+          rowMenu.classList.add('flex');
+        });
+      });
+
+      // Dismiss menu on outer click
+      document.addEventListener('click', () => {
+        if (!rowMenu.classList.contains('hidden')) {
+          rowMenu.classList.add('hidden');
+          rowMenu.classList.remove('flex');
+        }
+      });
+
+      // Toast notification helper
+      function showToast(msg) {
+        toastMessage.textContent = msg;
+        toast.classList.remove('translate-y-20', 'opacity-0');
+        toast.classList.add('translate-y-0', 'opacity-100');
+        setTimeout(() => {
+          toast.classList.add('translate-y-20', 'opacity-0');
+          toast.classList.remove('translate-y-0', 'opacity-100');
+        }, 3200);
+      }
+
+      // Menu Actions
+      const copyBtn = document.querySelector('.menu-copy-link');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          showToast('Enlace seguro copiado al portapapeles: lumen.mx/p/' + (currentActiveId || 'folio'));
+        });
+      }
+
+      const reminderBtn = document.querySelector('.menu-reminder');
+      if (reminderBtn) {
+        reminderBtn.addEventListener('click', () => {
+          showToast('Recordatorio enviado por correo al cliente con acceso al pliego.');
+        });
+      }
+
+      const downloadBtn = document.querySelector('.menu-download');
+      if (downloadBtn) {
+        downloadBtn.addEventListener('click', () => {
+          showToast('Generando hoja de contacto en PDF de alta resolución...');
+        });
+      }
+
+      // Modal Controls
+      if (btnNuevo) {
+        btnNuevo.addEventListener('click', () => {
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+        });
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      if (btnCerrarModal) btnCerrarModal.addEventListener('click', closeModal);
+      if (btnCancelarModal) btnCancelarModal.addEventListener('click', closeModal);
+
+      if (btnGuardarTrabajo) {
+        btnGuardarTrabajo.addEventListener('click', () => {
+          closeModal();
+          showToast('Nuevo trabajo registrado. Folio #LUM-2024-104 creado con éxito.');
+        });
+      }
+    })();
+  </script>
+</div></main></div></body></html>
