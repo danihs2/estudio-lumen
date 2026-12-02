@@ -3,4 +3,7 @@
 .env.*
 storage
 tests
+node_modules
+playwright-report
+test-results
 stitch_estudio_lumen_plataforma_web

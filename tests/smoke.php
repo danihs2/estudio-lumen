@@ -8,17 +8,30 @@ function check(bool $condition, string $message): void
     }
 }
 
-function request(string $path, ?array $form = null): array
+function request(string $path, ?array $form = null, array $files = []): array
 {
     global $base, $cookie;
     $headers = $cookie === '' ? [] : ['Cookie: ' . $cookie];
-    if ($form !== null) {
+    $body = http_build_query($form ?? []);
+    if ($files !== []) {
+        $boundary = bin2hex(random_bytes(16));
+        $headers[] = 'Content-Type: multipart/form-data; boundary=' . $boundary;
+        $body = '';
+        foreach ($form as $name => $value) {
+            $body .= "--$boundary\r\nContent-Disposition: form-data; name=\"$name\"\r\n\r\n$value\r\n";
+        }
+        foreach ($files as [$name, $bytes]) {
+            $body .= "--$boundary\r\nContent-Disposition: form-data; name=\"fotos[]\"; filename=\"$name\"\r\n"
+                . "Content-Type: application/octet-stream\r\n\r\n$bytes\r\n";
+        }
+        $body .= "--$boundary--\r\n";
+    } elseif ($form !== null) {
         $headers[] = 'Content-Type: application/x-www-form-urlencoded';
     }
     $context = stream_context_create(['http' => [
         'method' => $form === null ? 'GET' : 'POST',
         'header' => $headers,
-        'content' => http_build_query($form ?? []),
+        'content' => $body,
         'follow_location' => 0,
         'ignore_errors' => true,
         'timeout' => 5,
@@ -94,6 +107,7 @@ check(str_contains($work, $folio[0]) && str_contains($work, $client['correo']), 
 check(str_contains($work, '&lt;em&gt;Prueba aislada&lt;/em&gt;'), 'Las indicaciones se renderizan como texto');
 check(str_contains(request('/estudio/clientes.php')[2], $client['correo']), 'El directorio incluye al cliente registrado');
 check(request('/mis-trabajos.php')[0] === 403, 'La lista personal requiere el rol cliente');
+$jobId = (int) substr($folio[0], 4);
 
 foreach (['servicios' => 'Sesión individual', 'productos' => 'Paquete digital'] as $section => $original) {
     $catalogPath = "/estudio/$section.php";
@@ -131,4 +145,6 @@ check(!str_contains(request('/mis-trabajos.php?trabajo=' . $folio[0])[2], $folio
 foreach (['trabajos', 'clientes', 'servicios', 'productos'] as $section) {
     check(request("/estudio/$section.php")[0] === 403, "Acceso por rol en $section");
 }
-echo "Fases 1 y 2 · Prueba HTTP correcta.\n";
+$otherCookie = $cookie;
+require __DIR__ . '/gallery-check.php';
+echo "Fases 1 a 3 · Prueba HTTP correcta.\n";

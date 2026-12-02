@@ -13,7 +13,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $email = strtolower(trim(field($_POST, 'correo')));
     $password = field($_POST, 'password');
     $user = false;
-    if (valid_email($email) && valid_password($password)) {
+    if (valid_email($email) && hashable_password($password)) {
         $query = db()->prepare('SELECT id, password_hash, role FROM users WHERE email = ?');
         $query->execute([$email]);
         $user = $query->fetch();

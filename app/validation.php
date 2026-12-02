@@ -8,7 +8,12 @@ function valid_email(string $email): bool
 
 function valid_password(string $password): bool
 {
-    return strlen($password) >= 8 && strlen($password) <= 72 && !str_contains($password, "\0");
+    return strlen($password) >= 8 && hashable_password($password);
+}
+
+function hashable_password(string $password): bool
+{
+    return $password !== '' && strlen($password) <= 72 && !str_contains($password, "\0");
 }
 
 function valid_text(string $value, int $limit): bool

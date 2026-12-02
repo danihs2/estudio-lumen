@@ -18,3 +18,16 @@ if (requestForm) {
         }
     });
 }
+
+const galleryForm = document.querySelector("[data-gallery-form]");
+if (galleryForm) {
+    const count = galleryForm.querySelector("[data-selection-count]");
+    const progress = galleryForm.querySelector("[data-selection-progress]");
+    const updateSelection = () => {
+        const selected = galleryForm.querySelectorAll('input[type="checkbox"]:checked').length;
+        count.textContent = selected;
+        progress.value = selected;
+    };
+    galleryForm.addEventListener("change", updateSelection);
+    window.addEventListener("pageshow", updateSelection);
+}

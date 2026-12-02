@@ -3,7 +3,7 @@
 **Alcance:** proyecto escolar implementable en un día con ayuda de un agente de IA.  
 **Resultado:** un cliente solicita un servicio, el estudio publica una galería, el cliente confirma sus fotos y el estudio entrega esas fotos en un ZIP.
 
-Usa PHP 8.x, Apache, SQLite con PDO, HTML, una hoja CSS compartida y JavaScript. Ejecuta todo con Docker Compose. Trabaja en las tres fases en orden y prueba lo que quede funcional al cierre de cada una.
+Usa PHP 8.x, Apache, SQLite con PDO, HTML, una hoja CSS compartida y JavaScript. Ejecuta todo con Docker Compose. Implementa las primeras tres fases en orden y valida el flujo completo en la fase 4.
 
 ## Referencia de diseño
 
@@ -43,6 +43,13 @@ El sitio debe ser responsivo. En celular, los formularios, las acciones principa
 | Listo | El estudio genera la entrega y el ZIP queda guardado. |
 
 **Aceptación:** el estudio carga tres fotos y el cliente confirma dos. El ZIP contiene exactamente esas dos fotos, sin duplicados. Otra cuenta no puede abrir la galería, una foto ni el ZIP mediante sus URLs. Tras recrear el contenedor con el mismo directorio del repo, la cuenta, el trabajo, las fotos y la entrega siguen disponibles.
+
+## Fase 4 · Prueba de punta a punta con Playwright
+
+- Ejecutar el flujo de las tres fases con Playwright Test en Chromium. Usar la interfaz real para registrar al cliente, solicitar el servicio, publicar tres fotos, marcar dos y descargar la entrega.
+- Verificar el contador, el contenido del ZIP, el aislamiento entre cuentas y la persistencia al recrear el contenedor. Ejecutar en una instancia Docker con puerto y volumen propios.
+
+**Aceptación:** `npm run test:e2e` completa el recorrido y genera un reporte HTML. Si falla, el reporte conserva una captura y una traza del navegador.
 
 ## Las 12 páginas
 

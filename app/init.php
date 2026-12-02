@@ -66,6 +66,24 @@ try {
             PRAGMA user_version = 2;
         ");
     }
+    if ($version < 3) {
+        $pdo->exec("
+            CREATE TABLE photos (
+                id INTEGER PRIMARY KEY,
+                job_id INTEGER NOT NULL REFERENCES jobs(id),
+                original_name TEXT NOT NULL,
+                path TEXT NOT NULL UNIQUE,
+                UNIQUE(job_id, id)
+            );
+            CREATE TABLE selections (
+                job_id INTEGER NOT NULL,
+                photo_id INTEGER NOT NULL,
+                PRIMARY KEY(job_id, photo_id),
+                FOREIGN KEY(job_id, photo_id) REFERENCES photos(job_id, id)
+            );
+            PRAGMA user_version = 3;
+        ");
+    }
     $pdo->exec('COMMIT');
 } catch (Throwable $error) {
     $pdo->exec('ROLLBACK');

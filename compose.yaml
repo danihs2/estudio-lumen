@@ -8,6 +8,8 @@ services:
       ESTUDIO_EMAIL: ${ESTUDIO_EMAIL:?Define ESTUDIO_EMAIL en .env}
       ESTUDIO_PASSWORD: ${ESTUDIO_PASSWORD:?Define ESTUDIO_PASSWORD en .env}
       SESSION_SECURE: ${SESSION_SECURE:-0}
+      DEMO_SEED: ${DEMO_SEED:-0}
+      DEMO_CLIENT_PASSWORD: ${DEMO_CLIENT_PASSWORD:-}
     volumes:
       - ./storage:/var/www/html/storage
 

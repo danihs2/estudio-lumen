@@ -1,0 +1,11 @@
+services:
+  app:
+    ports: !override
+      - target: 80
+        host_ip: 127.0.0.1
+    volumes: !override
+      - test_storage:/var/www/html/storage
+    restart: "no"
+
+volumes:
+  test_storage:
